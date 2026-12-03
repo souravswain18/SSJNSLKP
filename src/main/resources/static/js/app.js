@@ -289,13 +289,23 @@ let cityChaptersData = [
         year: '2024'
       }
     ],
-    videoCount: 1,
+    videoCount: 2,
     videos: [
+      {
+        id: 'koraput-video-2',
+        title: 'ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ଓ ଲୋକ କଳା ମହାସମାବେଶ (Jeypore Mahasamabesa - UD Media News)',
+        subTitle: 'Pradeep Prajwalan, Jagannath Puja & Radhe Radhe Sankirtan with Jeypore MLA Shri Tara Prasad Bahinipati',
+        src: 'assets/videos/koraput-jeypore-mahasamabesa-udmedia.mp4',
+        poster: 'assets/images/koraput-sambad-mahasamabesa-darshan.jpg',
+        desc: 'Full 9m37s live coverage by UD Media News from Dussehra Padia, Jeypore (22 April 2024): Reception of Chief Guest Jeypore MLA Shri Tara Prasad Bahinipati, ceremonial Pradeep Prajwalan & Mahaprabhu Sri Jagannath Puja with State President Sri Sidhartha Sankar Swain, addresses across 14 blocks of undivided Koraput, and ecstatic Radhe Radhe Harinam Sankirtan with thousands of mandali devotees.',
+        sizeBadge: '38 MB HD MP4'
+      },
       {
         id: 'koraput-video-1',
         title: 'ଆଦିବାସୀ ଚଢେଇଆ-ଚଢେଇଆଣୀ ଲୋକନୃତ୍ୟ ଓ ସଚେତନତା (Tribal Folk Dance Awareness - Argus News)',
         subTitle: 'Traditional Indigenous Folk Dance & Cultural Heritage Awareness Broadcast',
         src: 'assets/videos/koraput-tribal-folk-dance-awareness-argus.mp4',
+        poster: 'assets/images/koraput-chadeia-dance-broadcast-thumb.jpg',
         desc: 'Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.',
         sizeBadge: '44 MB HD MP4'
       }
@@ -1107,6 +1117,39 @@ let activitiesData = [
     tags: ['Koraput', 'Argus News', 'Chadeia Dance', 'Lok Kala', 'Awareness']
   },
 
+  {
+    id: 'photo-koraput-video-1',
+    title: 'ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ମହାସମାବେଶ — ବିଧାୟକ ତାରା ପ୍ରସାଦ ବାହିନୀପତି (Live Video)',
+    city: 'Koraput',
+    cityKey: 'koraput',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (UD Media News)',
+    year: '2024',
+    imageSrc: 'assets/images/koraput-sambad-mahasamabesa-darshan.jpg',
+    videoSrc: 'assets/videos/koraput-jeypore-mahasamabesa-udmedia.mp4',
+    isVideo: true,
+    sizeBadge: '38 MB HD MP4',
+    desc: 'Full 9m37s live coverage by UD Media News from Dussehra Padia, Jeypore (22 April 2024): Reception of Chief Guest Jeypore MLA Shri Tara Prasad Bahinipati, ceremonial Pradeep Prajwalan & Jagannath Puja with State President Sri Sidhartha Sankar Swain, and ecstatic Radhe Radhe Harinam Sankirtan with thousands of devotees.',
+    location: 'Dussehra Padia, Jeypore, Koraput',
+    tags: ['Koraput', 'Jeypore', 'UD Media News', 'Live Video', 'Tara Prasad Bahinipati', 'Mahasamabesa']
+  },
+  {
+    id: 'photo-koraput-video-2',
+    title: '‘ଆର୍ଗସ ନ୍ୟୁଜ’ରେ ଆଦିବାସୀ ଚଢେଇଆ-ଚଢେଇଆଣୀ ଲୋକନୃତ୍ୟ ସଚେତନତା (Live Video)',
+    city: 'Koraput',
+    cityKey: 'koraput',
+    category: 'lok-kala',
+    categoryLabel: '🎥 Live HD Video (Argus News)',
+    year: '2024',
+    imageSrc: 'assets/images/koraput-chadeia-dance-broadcast-thumb.jpg',
+    videoSrc: 'assets/videos/koraput-tribal-folk-dance-awareness-argus.mp4',
+    isVideo: true,
+    sizeBadge: '44 MB HD MP4',
+    desc: 'Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.',
+    location: 'District Cultural Awareness Venue, Koraput',
+    tags: ['Koraput', 'Argus News', 'Live Video', 'Chadeia Dance', 'Lok Kala']
+  },
+
   // 4. Nabarangpur (Real Photos from Official District Samabesa)
   {
     id: 'photo-nabrangpur-1',
@@ -1756,19 +1799,29 @@ async function loadDataFromBackend() {
     if (photosRes.ok) {
       const livePhotos = await photosRes.json();
       if (Array.isArray(livePhotos) && livePhotos.length > 0) {
-        activitiesData = livePhotos.map(p => ({
-          id: p.photoKey || 'p-' + p.id,
-          title: p.title,
-          city: p.city,
-          cityKey: p.cityKey,
-          category: p.category,
-          categoryLabel: p.categoryLabel,
-          year: p.year,
-          imageSrc: p.imageSrc,
-          desc: p.description,
-          location: p.location,
-          tags: p.tags || []
-        }));
+        const localActivities = [...activitiesData];
+        const mappedLive = livePhotos.map(p => {
+          const localMatch = localActivities.find(loc => loc.id === p.photoKey);
+          return {
+            id: p.photoKey || 'p-' + p.id,
+            title: p.title,
+            city: p.city,
+            cityKey: p.cityKey,
+            category: p.category,
+            categoryLabel: p.categoryLabel,
+            year: p.year,
+            imageSrc: p.imageSrc,
+            videoSrc: localMatch ? localMatch.videoSrc : undefined,
+            isVideo: localMatch ? Boolean(localMatch.isVideo) : Boolean(p.photoKey && p.photoKey.includes('video')),
+            sizeBadge: localMatch ? localMatch.sizeBadge : undefined,
+            desc: p.description,
+            location: p.location,
+            tags: p.tags || []
+          };
+        });
+        const liveIds = new Set(mappedLive.map(x => x.id));
+        const extraLocal = localActivities.filter(loc => !liveIds.has(loc.id));
+        activitiesData = [...mappedLive, ...extraLocal];
         renderGalleryPhotos();
       }
     }
@@ -2723,7 +2776,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
   if (titleEl) titleEl.textContent = `📍 ${cityName} Chapter — Seva Darshan`;
   if (subTitleEl) subTitleEl.textContent = `${citySub} • ${photos.length} Photos ${hasVideo ? `• 🎥 ${videos.length} Live Video${videos.length > 1 ? 's' : ''}` : ''}`;
 
-  window.switchDistrictTab = function(tabName) {
+  window.switchDistrictTab = function(tabName, videoIdx = 0) {
     const tabs = bodyEl.querySelectorAll('.district-modal-tab');
     tabs.forEach(t => t.classList.remove('active'));
     const clickedTab = bodyEl.querySelector(`[data-tab="${tabName}"]`);
@@ -2736,9 +2789,12 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
       if (photosPane) photosPane.style.display = 'none';
       if (videoPane) {
         videoPane.style.display = 'block';
-        const firstV = videoPane.querySelector('video');
-        if (firstV && firstV.paused) {
-          firstV.play().catch(() => {});
+        const allV = videoPane.querySelectorAll('video');
+        allV.forEach(v => v.pause());
+        const targetV = document.getElementById(`districtVideoPlayer_${videoIdx}`) || videoPane.querySelector('video');
+        if (targetV) {
+          targetV.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          targetV.play().catch(() => {});
         }
       }
     } else {
@@ -2775,7 +2831,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
               <span>🎥 ${videos.length} Live HD Broadcast Video${videos.length > 1 ? 's' : ''} Available for ${cityName}</span>
             </div>
             <div style="color: var(--text-light); font-size: 0.88rem; margin-top: 0.35rem; line-height: 1.45;">
-              ${cityId === 'puri' ? 'Includes official ‘Argus News’ live telecast of Singhadwara Daily Harinam (26 MB) & Badadanda Women Sankirtan Shobhayatra (64 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`}
+              ${cityId === 'puri' ? 'Includes official ‘Argus News’ live telecast of Singhadwara Daily Harinam (26 MB) & Badadanda Women Sankirtan Shobhayatra (64 MB).' : (cityId === 'koraput' ? 'Includes UD Media News Jeypore Dussehra Padia Mahasamabesa with MLA Shri Tara Prasad Bahinipati (38 MB) & Argus News Tribal Folk Dance broadcast (44 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`)}
             </div>
           </div>
           <button type="button" class="btn-primary" onclick="switchDistrictTab('video')" style="padding: 0.55rem 1.35rem; font-size: 0.92rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.45rem;">
@@ -2793,8 +2849,8 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
         <div class="district-modal-grid">
           ${hasVideo ? videos.map((vid, vIdx) => `
             <article class="district-modal-card" style="border: 1.5px solid var(--gold-light); box-shadow: 0 4px 15px rgba(212,175,55,0.2);">
-              <div class="district-modal-img-wrap" onclick="switchDistrictTab('video')" title="Click to play video">
-                <img src="${photos.length > vIdx ? photos[vIdx].src : (photos.length > 0 ? photos[0].src : '')}" alt="${vid.title}" class="district-modal-img" loading="lazy">
+              <div class="district-modal-img-wrap" onclick="switchDistrictTab('video', ${vIdx})" title="Click to play video">
+                <img src="${vid.poster || (photos.length > vIdx ? photos[vIdx].src : (photos.length > 0 ? photos[0].src : ''))}" alt="${vid.title}" class="district-modal-img" loading="lazy">
                 <div class="photo-video-badge"><i class="fas fa-play"></i> LIVE VIDEO</div>
                 <div class="city-photo-overlay" style="background: rgba(0,0,0,0.55);">
                   <div class="photo-zoom-icon play-icon-pulse"><i class="fas fa-play"></i></div>
@@ -2809,7 +2865,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
                 <h4 class="district-modal-card-title">${vid.title}</h4>
                 <p class="district-modal-card-desc">${vid.desc}</p>
                 <div class="district-modal-card-footer">
-                  <button type="button" class="btn-primary" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;" onclick="switchDistrictTab('video')">
+                  <button type="button" class="btn-primary" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;" onclick="switchDistrictTab('video', ${vIdx})">
                     <i class="fas fa-play"></i> Watch Now
                   </button>
                   <a href="${vid.src}" download target="_blank" class="btn-secondary" style="font-size: 0.8rem; padding: 0.35rem 0.75rem; text-decoration: none;">
@@ -2853,7 +2909,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
         <div class="district-videos-list" style="display: flex; flex-direction: column; gap: 2rem;">
           ${videos.map((vid, idx) => `
             <div class="district-video-wrapper">
-              <video id="districtVideoPlayer_${idx}" class="district-video-player" controls playsinline preload="metadata" poster="${photos.length > idx ? photos[idx].src : (photos.length > 0 ? photos[0].src : '')}">
+              <video id="districtVideoPlayer_${idx}" class="district-video-player" controls playsinline preload="metadata" poster="${vid.poster || (photos.length > idx ? photos[idx].src : (photos.length > 0 ? photos[0].src : ''))}">
                 <source src="${vid.src}" type="video/mp4">
                 Your browser does not support HTML5 video streaming.
               </video>

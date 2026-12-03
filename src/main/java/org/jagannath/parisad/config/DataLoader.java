@@ -64,8 +64,8 @@ public class DataLoader implements CommandLineRunner {
             }
         });
         chapterRepository.findByCityKey("koraput").ifPresent(ch -> {
-            if (ch.getPhotoCount() != 7) {
-                ch.setPhotoCount(7);
+            if (ch.getPhotoCount() != 8) {
+                ch.setPhotoCount(8);
                 ch.setActivities(Arrays.asList(
                     "District Level Sankirtan and Loka Kala Mahasamabesa at Jeypore Dussehra Padia",
                     "Grand Nagar Sankirtan Shobhayatra from Jeypore Jagannath Mandir with 14 blocks",
@@ -136,7 +136,21 @@ public class DataLoader implements CommandLineRunner {
                         Arrays.asList("Puri", "Argus News", "Live Video", "Women Mandali", "Shobhayatra", "Badadanda"))
                 ));
             }
-            if (photoRepository.findByCityKey("jharsuguda").size() < 4) {
+            if (photoRepository.findByCityKey("koraput").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
+                photoRepository.saveAll(Arrays.asList(
+                    new ActivityPhoto("photo-koraput-video-1", "ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ମହାସମାବେଶ — ବିଧାୟକ ତାରା ପ୍ରସାଦ ବାହିନୀପତି (Live Video)", "Koraput", "koraput",
+                        "sankirtan", "🎥 Live HD Video (UD Media News)", "2024", "assets/images/koraput-sambad-mahasamabesa-darshan.jpg",
+                        "Full 9m37s live coverage by UD Media News from Dussehra Padia, Jeypore (22 April 2024): Reception of Chief Guest Jeypore MLA Shri Tara Prasad Bahinipati, ceremonial Pradeep Prajwalan & Jagannath Puja with State President Sri Sidhartha Sankar Swain, and ecstatic Radhe Radhe Harinam Sankirtan with thousands of devotees.",
+                        "Dussehra Padia, Jeypore, Koraput",
+                        Arrays.asList("Koraput", "Jeypore", "UD Media News", "Live Video", "Tara Prasad Bahinipati", "Mahasamabesa")),
+                    new ActivityPhoto("photo-koraput-video-2", "‘ଆର୍ଗସ ନ୍ୟୁଜ’ରେ ଆଦିବାସୀ ଚଢେଇଆ-ଚଢେଇଆଣୀ ଲୋକନୃତ୍ୟ ସଚେତନତା (Live Video)", "Koraput", "koraput",
+                        "lok-kala", "🎥 Live HD Video (Argus News)", "2024", "assets/images/koraput-chadeia-dance-broadcast-thumb.jpg",
+                        "Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.",
+                        "District Cultural Awareness Venue, Koraput",
+                        Arrays.asList("Koraput", "Argus News", "Live Video", "Chadeia Dance", "Lok Kala"))
+                ));
+            }
+                        if (photoRepository.findByCityKey("jharsuguda").size() < 4) {
                 photoRepository.saveAll(Arrays.asList(
                     new ActivityPhoto("photo-jharsuguda-1", "ଝାରସୁଗୁଡ଼ା ମହିଳା ସଂକୀର୍ତ୍ତନ ସେବା ମଣ୍ଡଳୀର ମହାସମାବେଶ", "Jharsuguda", "jharsuguda",
                         "sankirtan", "Women Sankirtan Mandali", "2024", "assets/images/jharsuguda-women-sankirtan-samavesh.jpg",
@@ -507,6 +521,16 @@ public class DataLoader implements CommandLineRunner {
                 "Argus News television broadcast coverage of traditional Chadeia-Chadeiani tribal folk dance awareness performance supported by Parishad.",
                 "District Cultural Awareness Venue, Koraput",
                 Arrays.asList("Koraput", "Argus News", "Chadeia Dance", "Lok Kala", "Awareness")),
+            new ActivityPhoto("photo-koraput-video-1", "ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ମହାସମାବେଶ — ବିଧାୟକ ତାରା ପ୍ରସାଦ ବାହିନୀପତି (Live Video)", "Koraput", "koraput",
+                "sankirtan", "🎥 Live HD Video (UD Media News)", "2024", "assets/images/koraput-sambad-mahasamabesa-darshan.jpg",
+                "Full 9m37s live coverage by UD Media News from Dussehra Padia, Jeypore (22 April 2024): Reception of Chief Guest Jeypore MLA Shri Tara Prasad Bahinipati, ceremonial Pradeep Prajwalan & Jagannath Puja with State President Sri Sidhartha Sankar Swain, and ecstatic Radhe Radhe Harinam Sankirtan with thousands of devotees.",
+                "Dussehra Padia, Jeypore, Koraput",
+                Arrays.asList("Koraput", "Jeypore", "UD Media News", "Live Video", "Tara Prasad Bahinipati", "Mahasamabesa")),
+            new ActivityPhoto("photo-koraput-video-2", "‘ଆର୍ଗସ ନ୍ୟୁଜ’ରେ ଆଦିବାସୀ ଚଢେଇଆ-ଚଢେଇଆଣୀ ଲୋକନୃତ୍ୟ ସଚେତନତା (Live Video)", "Koraput", "koraput",
+                "lok-kala", "🎥 Live HD Video (Argus News)", "2024", "assets/images/koraput-chadeia-dance-broadcast-thumb.jpg",
+                "Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.",
+                "District Cultural Awareness Venue, Koraput",
+                Arrays.asList("Koraput", "Argus News", "Live Video", "Chadeia Dance", "Lok Kala")),
 
             // 4. Nabarangpur (Real Photos from Official District Samabesa)
             new ActivityPhoto("photo-nabrangpur-1", "ଜିଲ୍ଲାସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ଓ ଲୋକ କଳା ମହା ଶୋଭାଯାତ୍ରା", "Nabarangpur", "nabrangpur",
