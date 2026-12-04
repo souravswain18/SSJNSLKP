@@ -46,7 +46,7 @@ let cityChaptersData = [
       'Continuous Ananda Bazar Mahaprasad distribution to sadhus & pilgrims',
       'Kartik Niyam Seva Akhanda Kirtan & Traditional Bhajan Samaroh'
     ],
-    photoCount: 7,
+    photoCount: 10,
     photos: [
       {
         id: 'puri-photo-1',
@@ -103,6 +103,30 @@ let cityChaptersData = [
         src: 'assets/images/puri-mahaprasad-seva.svg',
         desc: 'Parishad volunteers offering warm holy Mahaprasad to visiting pilgrims, ascetics, and devotees at Lions Gate.',
         year: '2024'
+      },
+      {
+        id: 'puri-photo-8',
+        title: 'ପୁରୀ ସାଂସଦ ଡଃ ସମ୍ବିତ ପାତ୍ରଙ୍କ ସହ ସୌଜନ୍ୟମୂଳକ ସାକ୍ଷାତ ଓ ସମ୍ବର୍ଦ୍ଧନା',
+        subTitle: 'Courtesy Meet & Felicitation with Hon\'ble Puri MP Dr. Sambit Patra',
+        src: 'assets/images/puri-mp-sambit-patra-felicitation.jpg',
+        desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saints, and delegation honoring Hon\'ble Member of Parliament (Puri) Dr. Sambit Patra with sacred Jagannath Dham literature and traditional uttariya outside Conference Hall.',
+        year: '2025'
+      },
+      {
+        id: 'puri-photo-9',
+        title: 'ପୁରୀରେ ପ୍ରଶାସନିକ ଅଧିକାରୀ ଓ ସାଧୁସନ୍ଥଙ୍କ ସହ ସଂକୀର୍ତ୍ତନ ଆଲୋଚନା',
+        subTitle: 'Parishad Delegation & Administrative Coordination Meet in Puri',
+        src: 'assets/images/puri-administrative-dignitary-delegation.jpg',
+        desc: 'State President Sri Sidhartha Sankar Swain along with senior saint and Parishad representative honoring an administrative dignitary with traditional Sambalpuri uttariya and submitting official representation in Puri.',
+        year: '2025'
+      },
+      {
+        id: 'puri-photo-10',
+        title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ପାଇଁ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ',
+        subTitle: 'Presenting Official Srikhetra Sankirtan Invitation & Sacred Uttariya',
+        src: 'assets/images/puri-dignitary-invitation-uttariya.jpg',
+        desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to an honored dignitary for Srikhetra Puri Harinam Sankirtan programmes.',
+        year: '2025'
       }
     ],
     videos: [
@@ -137,6 +161,24 @@ let cityChaptersData = [
         src: 'assets/videos/puri-dham-badadanda-sankirtan-darshan-2.mp4',
         desc: 'Hundreds of devotees and village kirtan mandalis singing in ecstatic bliss, carrying sacred flags and invoking Mahaprabhu Jagannath at the holy Srikhetra Peetha.',
         sizeBadge: '31 MB HD MP4'
+      },
+      {
+        id: 'puri-video-5',
+        title: 'ଶ୍ରୀମନ୍ଦିର ସିଂହଦ୍ୱାର ସମ୍ମୁଖରେ ନାମ ସଂକୀର୍ତ୍ତନ ଶୁଭାରମ୍ଭ — ଭକ୍ତ ସମାବେଶ (Srimandir Singhadwara Sankirtan - Part 5)',
+        subTitle: 'Live Harinam Sankirtan before Holy Srimandir & Aruna Stambha with State President Sri Sidhartha Sankar Swain',
+        src: 'assets/videos/puri-srimandir-singhadwara-sankirtan-shubarambha-1.mp4',
+        poster: 'assets/images/puri-srimandir-singhadwara-sankirtan-flag-poster.jpg',
+        desc: 'Devotional live footage (01m 26s) right before Sri Jagannath Mandir Singhadwara & Aruna Stambha in Puri: Hundreds of women kirtaniyas and village mandalis led by State President Sri Sidhartha Sankar Swain singing Harinam Sankirtan with sacred flag, mridanga, and kartal under the divine sight of Nilachakra.',
+        sizeBadge: '36 MB HD MP4'
+      },
+      {
+        id: 'puri-video-6',
+        title: 'ପୁରୀ ଶ୍ରୀଜଗନ୍ନାଥ ମନ୍ଦିର ଅନିର୍ଦ୍ଦିଷ୍ଟ କାଳୀନ ସଂକୀର୍ତ୍ତନ ଶୁଭାରମ୍ଭ (Srimandir Continuous Sankirtan Launch - Part 6)',
+        subTitle: 'Parishad Official Banner Launch & Congregational Sankirtan outside Srimandir, Puri',
+        src: 'assets/videos/puri-srimandir-singhadwara-sankirtan-shubarambha-2.mp4',
+        poster: 'assets/images/puri-srimandir-sankirtan-banner-poster.jpg',
+        desc: 'Live ground darshan (37s) showing devotees holding the official Parishad banner for the continuous Harinam Sankirtan mission at Srikhetra Puri Sri Jagannath Mandir, joyfully singing Hare Krishna Hare Rama with mridanga and kartal along Badadanda.',
+        sizeBadge: '27 MB HD MP4'
       }
     ]
   },
@@ -982,6 +1024,77 @@ let activitiesData = [
     desc: 'Spectacular live coverage on Argus News: Hundreds of women sankirtaniyas in traditional attire performing Harinam along Puri Badadanda, with mridanga acharyas and on-field leadership interview on traditional artists patronage.',
     location: 'Grand Road (Badadanda), Puri',
     tags: ['Puri', 'Argus News', 'Live Video', 'Women Mandali', 'Shobhayatra', 'Badadanda']
+  },
+  {
+    id: 'photo-puri-5',
+    title: 'ପୁରୀ ସାଂସଦ ଡଃ ସମ୍ବିତ ପାତ୍ରଙ୍କ ସହ ସୌଜନ୍ୟମୂଳକ ସାକ୍ଷାତ ଓ ସମ୍ବର୍ଦ୍ଧନା',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'satsang',
+    categoryLabel: 'Official Dignitary Meet',
+    year: '2025',
+    imageSrc: 'assets/images/puri-mp-sambit-patra-felicitation.jpg',
+    desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saints, and delegation honoring Hon\'ble Puri MP Dr. Sambit Patra with sacred Jagannath Dham literature and traditional uttariya.',
+    location: 'Conference Hall, Puri',
+    tags: ['Puri', 'Sambit Patra', 'MP Puri', 'Official Meet', 'Felicitation']
+  },
+  {
+    id: 'photo-puri-6',
+    title: 'ପୁରୀରେ ପ୍ରଶାସନିକ ଅଧିକାରୀ ଓ ସାଧୁସନ୍ଥଙ୍କ ସହ ସଂକୀର୍ତ୍ତନ ଆଲୋଚନା',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'satsang',
+    categoryLabel: 'Official Meeting',
+    year: '2025',
+    imageSrc: 'assets/images/puri-administrative-dignitary-delegation.jpg',
+    desc: 'State President Sri Sidhartha Sankar Swain along with senior saint and Parishad representative honoring an administrative dignitary with traditional Sambalpuri uttariya in Puri.',
+    location: 'Puri Dham',
+    tags: ['Puri', 'Administration', 'Official Meeting', 'Leadership']
+  },
+  {
+    id: 'photo-puri-7',
+    title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ପାଇଁ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'satsang',
+    categoryLabel: 'Official Invitation',
+    year: '2025',
+    imageSrc: 'assets/images/puri-dignitary-invitation-uttariya.jpg',
+    desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to an honored dignitary for Srikhetra Puri Sankirtan.',
+    location: 'Puri Dham',
+    tags: ['Puri', 'Invitation', 'Sankirtan', 'Uttariya']
+  },
+  {
+    id: 'photo-puri-video-3',
+    title: 'ଶ୍ରୀମନ୍ଦିର ସିଂହଦ୍ୱାର ସମ୍ମୁଖରେ ନାମ ସଂକୀର୍ତ୍ତନ ଶୁଭାରମ୍ଭ — ଭକ୍ତ ସମାବେଶ (Live Video)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (Srimandir Singhadwara)',
+    year: '2025',
+    imageSrc: 'assets/images/puri-srimandir-singhadwara-sankirtan-flag-poster.jpg',
+    videoSrc: 'assets/videos/puri-srimandir-singhadwara-sankirtan-shubarambha-1.mp4',
+    isVideo: true,
+    sizeBadge: '36 MB HD MP4',
+    desc: 'Devotional live footage (01m 26s) right before Sri Jagannath Mandir Singhadwara & Aruna Stambha in Puri: Hundreds of women kirtaniyas and village mandalis led by State President Sri Sidhartha Sankar Swain singing Harinam Sankirtan.',
+    location: 'Singhadwara & Aruna Stambha, Srimandir, Puri',
+    tags: ['Puri', 'Srimandir', 'Singhadwara', 'Live Video', 'Shubarambha', 'Harinam Sankirtan']
+  },
+  {
+    id: 'photo-puri-video-4',
+    title: 'ପୁରୀ ଶ୍ରୀଜଗନ୍ନାଥ ମନ୍ଦିର ଅନିର୍ଦ୍ଦିଷ୍ଟ କାଳୀନ ସଂକୀର୍ତ୍ତନ ଶୁଭାରମ୍ଭ (Live Video)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (Srimandir Launch)',
+    year: '2025',
+    imageSrc: 'assets/images/puri-srimandir-sankirtan-banner-poster.jpg',
+    videoSrc: 'assets/videos/puri-srimandir-singhadwara-sankirtan-shubarambha-2.mp4',
+    isVideo: true,
+    sizeBadge: '27 MB HD MP4',
+    desc: 'Live ground darshan (37s) showing devotees holding the official Parishad banner for the continuous Harinam Sankirtan mission at Srikhetra Puri Sri Jagannath Mandir.',
+    location: 'Badadanda & Srimandir East Gate, Puri',
+    tags: ['Puri', 'Srimandir', 'Banner Launch', 'Live Video', 'Badadanda']
   },
   // 2. Malkangiri (Authentic Ground Meeting Photos)
   {
@@ -2831,7 +2944,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
               <span>🎥 ${videos.length} Live HD Broadcast Video${videos.length > 1 ? 's' : ''} Available for ${cityName}</span>
             </div>
             <div style="color: var(--text-light); font-size: 0.88rem; margin-top: 0.35rem; line-height: 1.45;">
-              ${cityId === 'puri' ? 'Includes official ‘Argus News’ live telecast of Singhadwara Daily Harinam (26 MB) & Badadanda Women Sankirtan Shobhayatra (64 MB).' : (cityId === 'koraput' ? 'Includes UD Media News Jeypore Dussehra Padia Mahasamabesa with MLA Shri Tara Prasad Bahinipati (38 MB) & Argus News Tribal Folk Dance broadcast (44 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`)}
+              ${cityId === 'puri' ? 'Includes Argus News telecasts & live Srimandir Singhadwara Continuous Sankirtan Shubarambha videos (6 total HD clips).' : (cityId === 'koraput' ? 'Includes UD Media News Jeypore Dussehra Padia Mahasamabesa with MLA Shri Tara Prasad Bahinipati (38 MB) & Argus News Tribal Folk Dance broadcast (44 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`)}
             </div>
           </div>
           <button type="button" class="btn-primary" onclick="switchDistrictTab('video')" style="padding: 0.55rem 1.35rem; font-size: 0.92rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.45rem;">
