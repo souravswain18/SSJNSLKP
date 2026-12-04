@@ -122,7 +122,21 @@ public class DataLoader implements CommandLineRunner {
         if (photoRepository.count() == 0) {
             seedPhotos();
         } else {
-            if (photoRepository.findByCityKey("puri").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
+            if (photoRepository.findByCityKey("malkangiri").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
+                photoRepository.saveAll(Arrays.asList(
+                    new ActivityPhoto("photo-malkangiri-video-1", "ମାଲକାନଗିରି ଗ୍ରାମୀଣ ପାଦପ୍ରକ୍ଷାଳନ ସ୍ୱାଗତ, ତୁଳସୀ ଚଉରା ପ୍ରଣାମ ଓ ମନ୍ଦିର ପରିକ୍ରମା (Live Video)", "Malkangiri", "malkangiri",
+                        "sankirtan", "🎥 Live HD Video (Gramin Seva Yatra)", "2025", "assets/images/malkangiri-gramin-temple-parikrama-poster.jpg",
+                        "Authentic ground video (02m 33s) from rural Malkangiri: Traditional Padaprakshalan and floral welcome of Parishad State President Sri Sidhartha Sankar Swain by village women devotees, Shankhadhwani Harinam Sankirtan procession, Tulasi Chaura Sashtanga Pranam, and temple parikrama.",
+                        "Gramin Temple Peetha, Malkangiri",
+                        Arrays.asList("Malkangiri", "Gramin Yatra", "Live Video", "Padaprakshalan", "Temple Parikrama")),
+                    new ActivityPhoto("photo-malkangiri-video-2", "ମାଲକାନଗିରି ମହାସଂକୀର୍ତ୍ତନ ଓ ଲୋକକଳା ସମାବେଶ ଶୋଭାଯାତ୍ରା (Live Video)", "Malkangiri", "malkangiri",
+                        "sankirtan", "🎥 Live HD Video (District Samabesa)", "2024", "assets/images/malkangiri-sankirtan-samabesa-procession.jpg",
+                        "Authentic ground video from the Malkangiri District Samabesa featuring President Sri Sidhartha Sankar Swain, sevaks, and local devotees in grand Harinam Sankirtan procession with traditional mridanga and dhol.",
+                        "Malkangiri Town, Malkangiri",
+                        Arrays.asList("Malkangiri", "Maha Samabesa", "Live Video", "Nagar Sankirtan"))
+                ));
+            }
+                        if (photoRepository.findByCityKey("puri").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
                 photoRepository.saveAll(Arrays.asList(
                     new ActivityPhoto("photo-puri-video-1", "‘ଆର୍ଗସ ନ୍ୟୁଜ’ ପ୍ରସାରଣ — ଶ୍ରୀକ୍ଷେତ୍ର ସିଂହଦ୍ୱାର ପ୍ରତିଦିନ ସଂକୀର୍ତ୍ତନ (Live Video)", "Puri Dham", "puri",
                         "sankirtan", "🎥 Live Broadcast Video (Argus News)", "2024", "assets/images/puri-singhadwara-daily-sankirtan-mandali.jpg",
@@ -553,6 +567,20 @@ public class DataLoader implements CommandLineRunner {
                 "Parishad members and local devotees gathered before the official banner showcasing Sri Jagannath deities and district dignitaries.",
                 "Malkangiri Town Seva Peetha",
                 Arrays.asList("Malkangiri", "Banner", "Devotees", "Lok Kala")),
+            new ActivityPhoto("photo-malkangiri-video-1",
+                "ମାଲକାନଗିରି ଗ୍ରାମୀଣ ପାଦପ୍ରକ୍ଷାଳନ ସ୍ୱାଗତ, ତୁଳସୀ ଚଉରା ପ୍ରଣାମ ଓ ମନ୍ଦିର ପରିକ୍ରମା (Live Video)",
+                "Malkangiri", "malkangiri", "sankirtan", "🎥 Live HD Video (Gramin Seva Yatra)", "2025",
+                "assets/images/malkangiri-gramin-temple-parikrama-poster.jpg",
+                "Authentic ground video (02m 33s) from rural Malkangiri: Traditional Padaprakshalan and floral welcome of Parishad State President Sri Sidhartha Sankar Swain by village women devotees, Shankhadhwani Harinam Sankirtan procession, Tulasi Chaura Sashtanga Pranam, and temple parikrama.",
+                "Gramin Temple Peetha, Malkangiri",
+                Arrays.asList("Malkangiri", "Gramin Yatra", "Live Video", "Padaprakshalan", "Temple Parikrama")),
+            new ActivityPhoto("photo-malkangiri-video-2",
+                "ମାଲକାନଗିରି ମହାସଂକୀର୍ତ୍ତନ ଓ ଲୋକକଳା ସମାବେଶ ଶୋଭାଯାତ୍ରା (Live Video)",
+                "Malkangiri", "malkangiri", "sankirtan", "🎥 Live HD Video (District Samabesa)", "2024",
+                "assets/images/malkangiri-sankirtan-samabesa-procession.jpg",
+                "Authentic ground video from the Malkangiri District Samabesa featuring President Sri Sidhartha Sankar Swain, sevaks, and local devotees in grand Harinam Sankirtan procession with traditional mridanga and dhol.",
+                "Malkangiri Town, Malkangiri",
+                Arrays.asList("Malkangiri", "Maha Samabesa", "Live Video", "Nagar Sankirtan")),
 
             // 3. Koraput (Real Photos from Official District Samabesa)
             new ActivityPhoto("photo-koraput-1", "ଜୟପୁର ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିରରୁ ନଗର ସଂକୀର୍ତ୍ତନ ଶୋଭାଯାତ୍ରା", "Koraput", "koraput",

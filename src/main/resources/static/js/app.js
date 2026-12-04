@@ -240,12 +240,23 @@ let cityChaptersData = [
         desc: 'Devotees and committee members offering pranam and discussing district-wide expansion of village Sankirtan mandalis and Loka Kala preservation.'
       }
     ],
+    videoCount: 2,
     videos: [
+      {
+        id: 'mkg-video-2',
+        title: 'ମାଲକାନଗିରି ଗ୍ରାମୀଣ ପାଦପ୍ରକ୍ଷାଳନ ସ୍ୱାଗତ, ତୁଳସୀ ଚଉରା ପ୍ରଣାମ ଓ ମନ୍ଦିର ପରିକ୍ରମା (Gramin Temple Yatra Video)',
+        subTitle: 'Ceremonial Padaprakshalan Welcome, Shankhadhwani, Tulasi Pranam & Temple Parikrama',
+        src: 'assets/videos/malkangiri-gramin-temple-parikrama-yatra.mp4',
+        poster: 'assets/images/malkangiri-gramin-temple-parikrama-poster.jpg',
+        desc: 'Authentic ground video (02m 33s) from rural Malkangiri: Traditional Padaprakshalan and floral welcome of Parishad State President Sri Sidhartha Sankar Swain by village women devotees, followed by Shankhadhwani Harinam Sankirtan procession, Sashtanga Pranam at Tulasi Chaura, and barefoot temple parikrama to Singhadwara.',
+        sizeBadge: '33 MB HD MP4'
+      },
       {
         id: 'mkg-video-1',
         title: 'ମାଲକାନଗିରି ମହାସଂକୀର୍ତ୍ତନ ଓ ଲୋକକଳା ସମାବେଶ (Malkangiri Maha Sankirtan Live Video)',
         subTitle: 'Nagar Sankirtan & Samabesa Live Shobhayatra',
         src: 'assets/videos/malkangiri-sankirtan-samabesa-darshan.mp4',
+        poster: 'assets/images/malkangiri-sankirtan-samabesa-procession.jpg',
         desc: 'Authentic ground video from the Malkangiri District Samabesa featuring President Sri Sidhartha Sankar Swain, sevaks, and local devotees in grand Harinam Sankirtan procession with traditional mridanga, dhol, and Sri Jagannath deities.',
         sizeBadge: '18 MB HD MP4'
       }
@@ -1174,6 +1185,39 @@ let activitiesData = [
     desc: 'Parishad members and local devotees gathered before the official banner showcasing Sri Jagannath deities and district dignitaries.',
     location: 'Malkangiri Town Seva Peetha',
     tags: ['Malkangiri', 'Banner', 'Devotees', 'Lok Kala']
+  },
+
+  {
+    id: 'photo-malkangiri-video-1',
+    title: 'ମାଲକାନଗିରି ଗ୍ରାମୀଣ ପାଦପ୍ରକ୍ଷାଳନ ସ୍ୱାଗତ, ତୁଳସୀ ଚଉରା ପ୍ରଣାମ ଓ ମନ୍ଦିର ପରିକ୍ରମା (Live Video)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (Gramin Seva Yatra)',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-gramin-temple-parikrama-poster.jpg',
+    videoSrc: 'assets/videos/malkangiri-gramin-temple-parikrama-yatra.mp4',
+    isVideo: true,
+    sizeBadge: '33 MB HD MP4',
+    desc: 'Authentic ground video (02m 33s) from rural Malkangiri: Traditional Padaprakshalan and floral welcome of Parishad State President Sri Sidhartha Sankar Swain by village women devotees, Shankhadhwani Harinam Sankirtan procession, Tulasi Chaura Sashtanga Pranam, and temple parikrama.',
+    location: 'Gramin Temple Peetha, Malkangiri',
+    tags: ['Malkangiri', 'Gramin Yatra', 'Live Video', 'Padaprakshalan', 'Temple Parikrama']
+  },
+  {
+    id: 'photo-malkangiri-video-2',
+    title: 'ମାଲକାନଗିରି ମହାସଂକୀର୍ତ୍ତନ ଓ ଲୋକକଳା ସମାବେଶ ଶୋଭାଯାତ୍ରା (Live Video)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (District Samabesa)',
+    year: '2024',
+    imageSrc: 'assets/images/malkangiri-sankirtan-samabesa-procession.jpg',
+    videoSrc: 'assets/videos/malkangiri-sankirtan-samabesa-darshan.mp4',
+    isVideo: true,
+    sizeBadge: '18 MB HD MP4',
+    desc: 'Authentic ground video from the Malkangiri District Samabesa featuring President Sri Sidhartha Sankar Swain, sevaks, and local devotees in grand Harinam Sankirtan procession with traditional mridanga and dhol.',
+    location: 'Malkangiri Town, Malkangiri',
+    tags: ['Malkangiri', 'Maha Samabesa', 'Live Video', 'Nagar Sankirtan']
   },
 
   // 3. Koraput (Real Photos from Official District Samabesa)
@@ -2944,7 +2988,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
               <span>🎥 ${videos.length} Live HD Broadcast Video${videos.length > 1 ? 's' : ''} Available for ${cityName}</span>
             </div>
             <div style="color: var(--text-light); font-size: 0.88rem; margin-top: 0.35rem; line-height: 1.45;">
-              ${cityId === 'puri' ? 'Includes Argus News telecasts & live Srimandir Singhadwara Continuous Sankirtan Shubarambha videos (6 total HD clips).' : (cityId === 'koraput' ? 'Includes UD Media News Jeypore Dussehra Padia Mahasamabesa with MLA Shri Tara Prasad Bahinipati (38 MB) & Argus News Tribal Folk Dance broadcast (44 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`)}
+              ${cityId === 'puri' ? 'Includes Argus News telecasts & live Srimandir Singhadwara Continuous Sankirtan Shubarambha videos (6 total HD clips).' : (cityId === 'koraput' ? 'Includes UD Media News Jeypore Dussehra Padia Mahasamabesa with MLA Shri Tara Prasad Bahinipati (38 MB) & Argus News Tribal Folk Dance broadcast (44 MB).' : (cityId === 'malkangiri' ? 'Includes Malkangiri Gramin Padaprakshalan & Temple Parikrama Yatra (33 MB) & District Maha Sankirtan Samabesa (18 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`))}
             </div>
           </div>
           <button type="button" class="btn-primary" onclick="switchDistrictTab('video')" style="padding: 0.55rem 1.35rem; font-size: 0.92rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.45rem;">
