@@ -75,7 +75,19 @@ public class DataLoader implements CommandLineRunner {
                 chapterRepository.save(ch);
             }
         });
-        chapterRepository.findByCityKey("nabrangpur").ifPresent(ch -> {
+        chapterRepository.findByCityKey("khordha").ifPresent(ch -> {
+            if (ch.getPhotoCount() != 4) {
+                ch.setPhotoCount(4);
+                ch.setActivities(Arrays.asList(
+                    "Cultural Sankirtan & Lok Kala performance at 8th Odisha State Book Fair, Exhibition Ground (04/12/2026)",
+                    "Weekly Central Harinam Prabhat Pheri & Sankirtan rally across Bhubaneswar-Khordha",
+                    "Statutory coordination with Police Commissionerate & Govt. of India MoSJ&E",
+                    "Srimad Bhagavad Gita & Bhagavata discourses for college youth"
+                ));
+                chapterRepository.save(ch);
+            }
+        });
+                chapterRepository.findByCityKey("nabrangpur").ifPresent(ch -> {
             if (ch.getPhotoCount() != 14) {
                 ch.setPhotoCount(14);
                 ch.setActivities(Arrays.asList(
@@ -191,6 +203,20 @@ public class DataLoader implements CommandLineRunner {
                         "Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.",
                         "District Cultural Awareness Venue, Koraput",
                         Arrays.asList("Koraput", "Argus News", "Live Video", "Chadeia Dance", "Lok Kala"))
+                ));
+            }
+                        if (photoRepository.findByCityKey("khordha").size() < 4) {
+                photoRepository.saveAll(Arrays.asList(
+                    new ActivityPhoto("photo-khordha-3", "୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ ଉଦଘାଟନ — ପାରମ୍ପରିକ ଲୋକକଳା ଦଳ", "Khordha", "khordha",
+                        "lok-kala", "Lok Kala & Cultural Teams", "2026", "assets/images/khordha-book-fair-inauguration-folk-troupe.jpg",
+                        "Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.",
+                        "Exhibition Ground, Bhubaneswar (Khordha)",
+                        Arrays.asList("Khordha", "Bhubaneswar", "Book Fair", "Exhibition Ground", "Lok Kala", "Inauguration", "2026")),
+                    new ActivityPhoto("photo-khordha-4", "୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ — ସାଂସ୍କୃତିକ ଦଳ ସହ ପରିବେଷଣ", "Khordha", "khordha",
+                        "lok-kala", "Lok Kala & Cultural Teams", "2026", "assets/images/khordha-book-fair-cultural-team-evening.jpg",
+                        "Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.",
+                        "Exhibition Ground, Bhubaneswar (Khordha)",
+                        Arrays.asList("Khordha", "Bhubaneswar", "Book Fair", "Exhibition Ground", "Cultural Teams", "Lok Kala", "2026"))
                 ));
             }
                         if (photoRepository.findByCityKey("jharsuguda").size() < 4) {
@@ -333,12 +359,12 @@ public class DataLoader implements CommandLineRunner {
 
             // 7. Khordha & Bhubaneswar
             new CityChapter("khordha", "Khordha (Bhubaneswar)", "ଖୋର୍ଦ୍ଧା • Barunei Peetha & Central Secretariat",
-                "Shri Sidhartha Sankar Swain (President)", "+91 94376 03767", "Central & Youth Wing", 2,
+                "Shri Sidhartha Sankar Swain (President)", "+91 94376 03767", "Central & Youth Wing", 4,
                 Arrays.asList(
+                    "Cultural Sankirtan & Lok Kala performance at 8th Odisha State Book Fair, Exhibition Ground (04/12/2026)",
                     "Weekly Central Harinam Prabhat Pheri & Sankirtan rally across Bhubaneswar-Khordha",
                     "Statutory coordination with Police Commissionerate & Govt. of India MoSJ&E",
-                    "Srimad Bhagavad Gita & Bhagavata discourses for college youth",
-                    "Free spiritual literature distribution and authentic Lok Kala preservation"
+                    "Srimad Bhagavad Gita & Bhagavata discourses for college youth"
                 )),
 
             // 8. Balasore
@@ -701,6 +727,16 @@ public class DataLoader implements CommandLineRunner {
                 Arrays.asList("Sambalpur", "District Collector", "Siddheshwar Baliram Bondar", "Felicitation", "Women Seva")),
 
             // 7. Khordha
+            new ActivityPhoto("photo-khordha-3", "୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ ଉଦଘାଟନ — ପାରମ୍ପରିକ ଲୋକକଳା ଦଳ", "Khordha", "khordha",
+                "lok-kala", "Lok Kala & Cultural Teams", "2026", "assets/images/khordha-book-fair-inauguration-folk-troupe.jpg",
+                "Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.",
+                "Exhibition Ground, Bhubaneswar (Khordha)",
+                Arrays.asList("Khordha", "Bhubaneswar", "Book Fair", "Exhibition Ground", "Lok Kala", "Inauguration", "2026")),
+            new ActivityPhoto("photo-khordha-4", "୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ — ସାଂସ୍କୃତିକ ଦଳ ସହ ପରିବେଷଣ", "Khordha", "khordha",
+                "lok-kala", "Lok Kala & Cultural Teams", "2026", "assets/images/khordha-book-fair-cultural-team-evening.jpg",
+                "Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.",
+                "Exhibition Ground, Bhubaneswar (Khordha)",
+                Arrays.asList("Khordha", "Bhubaneswar", "Book Fair", "Exhibition Ground", "Cultural Teams", "Lok Kala", "2026")),
             new ActivityPhoto("photo-khordha-1", "Barunei Peetha Prabhat Pheri", "Khordha", "khordha",
                 "sankirtan", "Harinam Sankirtan", "2025", "assets/images/khordha-barunei-sankirtan.svg",
                 "Early morning Harinam procession along the historic Barunei hills with hundreds of devotees.",

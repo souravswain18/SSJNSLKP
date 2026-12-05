@@ -675,12 +675,46 @@ let cityChaptersData = [
     contact: '+91 94376 03767',
     badge: 'Central & Youth Wing',
     activities: [
+      'Cultural Sankirtan & Lok Kala performance at 8th Odisha State Book Fair, Exhibition Ground (04/12/2026)',
       'Weekly Central Harinam Prabhat Pheri & Sankirtan rally across Bhubaneswar-Khordha',
       'Statutory coordination with Police Commissionerate & Govt. of India MoSJ&E',
-      'Srimad Bhagavad Gita & Bhagavata discourses for college youth',
-      'Free spiritual literature distribution and authentic Lok Kala preservation'
+      'Srimad Bhagavad Gita & Bhagavata discourses for college youth'
     ],
-    photoCount: 2
+    photoCount: 4,
+    photos: [
+      {
+        id: 'khordha-photo-1',
+        title: '୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ ଉଦଘାଟନ — ପାରମ୍ପରିକ ଲୋକକଳା ଦଳ',
+        subTitle: '8th State Level Book Fair Inauguration — Exhibition Ground, Bhubaneswar (04/12/2026)',
+        src: 'assets/images/khordha-book-fair-inauguration-folk-troupe.jpg',
+        desc: 'Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.',
+        year: '2026'
+      },
+      {
+        id: 'khordha-photo-2',
+        title: '୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ — ସାଂସ୍କୃତିକ ଦଳ ସହ ପରିବେଷଣ',
+        subTitle: '8th State Level Book Fair Cultural Showcase — Exhibition Ground (04/12/2026)',
+        src: 'assets/images/khordha-book-fair-cultural-team-evening.jpg',
+        desc: 'Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.',
+        year: '2026'
+      },
+      {
+        id: 'khordha-photo-3',
+        title: 'Barunei Peetha Prabhat Pheri',
+        subTitle: 'Harinam Sankirtan at Maa Barunei Peetha',
+        src: 'assets/images/khordha-barunei-sankirtan.svg',
+        desc: 'Early morning Harinam procession along the historic Barunei hills with hundreds of devotees.',
+        year: '2025'
+      },
+      {
+        id: 'khordha-photo-4',
+        title: 'Youth Sanskar & Bhagavata Discourses',
+        subTitle: 'Satsang & Youth Awakening',
+        src: 'assets/images/khordha-gita-satsang.svg',
+        desc: 'Spiritual youth gathering exploring the teachings of Srimad Bhagavata and Sanatana values.',
+        year: '2025'
+      }
+    ]
   },
   {
     id: 'balasore',
@@ -1522,6 +1556,32 @@ let activitiesData = [
   },
 
   // 7. Khordha
+  {
+    id: 'photo-khordha-3',
+    title: '୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ ଉଦଘାଟନ — ପାରମ୍ପରିକ ଲୋକକଳା ଦଳ',
+    city: 'Khordha',
+    cityKey: 'khordha',
+    category: 'lok-kala',
+    categoryLabel: 'Lok Kala & Cultural Teams',
+    year: '2026',
+    imageSrc: 'assets/images/khordha-book-fair-inauguration-folk-troupe.jpg',
+    desc: 'Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.',
+    location: 'Exhibition Ground, Bhubaneswar (Khordha)',
+    tags: ['Khordha', 'Bhubaneswar', 'Book Fair', 'Exhibition Ground', 'Lok Kala', 'Inauguration', '2026']
+  },
+  {
+    id: 'photo-khordha-4',
+    title: '୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ — ସାଂସ୍କୃତିକ ଦଳ ସହ ପରିବେଷଣ',
+    city: 'Khordha',
+    cityKey: 'khordha',
+    category: 'lok-kala',
+    categoryLabel: 'Lok Kala & Cultural Teams',
+    year: '2026',
+    imageSrc: 'assets/images/khordha-book-fair-cultural-team-evening.jpg',
+    desc: 'Performing at the Inauguration of 8th State level Book Fair at exhibition ground with various cultural Teams on 4/12/2026.',
+    location: 'Exhibition Ground, Bhubaneswar (Khordha)',
+    tags: ['Khordha', 'Bhubaneswar', 'Book Fair', 'Exhibition Ground', 'Cultural Teams', 'Lok Kala', '2026']
+  },
   {
     id: 'photo-khordha-1',
     title: 'Barunei Peetha Prabhat Pheri',
