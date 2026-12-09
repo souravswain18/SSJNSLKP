@@ -195,7 +195,7 @@ let cityChaptersData = [
       'Distribution of warm blankets, clothes, and essential supplies',
       'Fostering devotional harmony and preserving indigenous traditions'
     ],
-    photoCount: 6,
+    photoCount: 14,
     photos: [
       {
         id: 'mkg-photo-1',
@@ -238,19 +238,74 @@ let cityChaptersData = [
         subTitle: 'Satsang & Organization Meeting',
         src: 'assets/images/malkangiri-maha-samabesa-gathering.jpg',
         desc: 'Devotees and committee members offering pranam and discussing district-wide expansion of village Sankirtan mandalis and Loka Kala preservation.'
+      },
+      {
+        id: 'mkg-photo-7',
+        title: 'ମାଲକାନଗିରି ଜିଲ୍ଲା ନେତୃତ୍ୱ — ସଭାପତି ଓ ସମ୍ପାଦକ',
+        subTitle: 'District Leadership — President Ramachandra Gouda & Secretary Rama Chandra Majhi',
+        src: 'assets/images/malkangiri-district-leadership-president-secretary.jpg',
+        desc: 'Malkangiri District unit leadership showcasing District President Sri Ramachandra Gouda and District Secretary Sri Rama Chandra Majhi standing beside the holy Tulasi Chaura.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-8',
+        title: 'ଚିତ୍ରକୋଣ୍ଡା ବ୍ଲକ୍ ସଂକୀର୍ତ୍ତନ ମଣ୍ଡଳୀ ଓ ଲୋକକଳା',
+        subTitle: 'Block - Chitrakonda — Mandali Gatherings & Tribal Folk Dancers',
+        src: 'assets/images/malkangiri-block-chitrakonda-mandali-folk-arts.jpg',
+        desc: 'Sri Sri Jagannatha Nam Sankirtan Lok Kala Parisad documentation sheet from Chitrakonda Block, Malkangiri featuring rural kirtan mandalis, temple congregations, and traditional tribal folk dancers.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-9',
+        title: 'ଖଇରପୁଟ ବ୍ଲକ୍ — ମା’ ମଉଳି ମଣ୍ଡଳୀ ଓ ବଣ୍ଡା ପରମ୍ପରା',
+        subTitle: 'Block - Khairput — Maa Mauli Mandali & Indigenous Bonda Heritage',
+        src: 'assets/images/malkangiri-block-khairput-mandali-bonda-heritage.jpg',
+        desc: 'Khairput Block documentation sheet featuring Maa Mauli Sankirtan Mandali Kata Meta (02-05-2025), village kirtan gatherings, and indigenous Bonda folk dance and traditional attire.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-10',
+        title: 'କାଲିମେଳା ବ୍ଲକ୍ — ହରିନାମ ସଂକୀର୍ତ୍ତନ ଓ ବଣ୍ଡା ନୃତ୍ୟ',
+        subTitle: 'Block - Kalimela — Harinam Congregation & Bonda Cultural Dance',
+        src: 'assets/images/malkangiri-block-kalimela-sankirtan-bonda-dance.jpg',
+        desc: 'Kalimela Block collage featuring congregational harinam sankirtan, mridanga-saree cultural troupes, traditional Bonda Dance, and indigenous folk costumes.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-11',
+        title: 'ମାଲକାନଗିରି ବ୍ଲକ୍ ମଣ୍ଡଳୀ ସମାବେଶ ଓ ପାରମ୍ପରିକ ବାଦ୍ୟ',
+        subTitle: 'Block - Malkanagiri — Stage Congregation, Women Mandalis & Drummers',
+        src: 'assets/images/malkangiri-block-malkanagiri-mandali-drummers.jpg',
+        desc: 'Malkanagiri Block collage showcasing stage congregations, temple mandalis, white-plumed traditional percussionists and dancers, and active women sankirtan troupes.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-12',
+        title: 'କୋରୁକୋଣ୍ଡା ବ୍ଲକ୍ — ପ୍ରମାଣପତ୍ର ବଣ୍ଟନ ଓ ଲୋକନୃତ୍ୟ',
+        subTitle: 'Block - Korukonda — Parishad Certificate Lineup & Folk Artiste Troupes',
+        src: 'assets/images/malkangiri-block-korukonda-certificates-folk-arts.jpg',
+        desc: 'Korukonda Block Parishad sheet capturing certificate distribution to mandali representatives, temple sankirtan gatherings, and indigenous Bonda folk drummers and dancers.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-13',
+        title: 'ପଡ଼ିଆ ବ୍ଲକ୍ — ମଣ୍ଡଳୀ ପ୍ରମାଣପତ୍ର ଓ ଆଦିବାସୀ ସଂସ୍କୃତି',
+        subTitle: 'Block - Podia — Mandali Certificate Distribution & Tribal Heritage',
+        src: 'assets/images/malkangiri-block-podia-certificates-mandali.jpg',
+        desc: 'Podia Block Parishad compilation showcasing official certificate distribution lineups, pandal leaders, and local tribal cultural heritage.',
+        year: '2025'
+      },
+      {
+        id: 'mkg-photo-14',
+        title: 'ମାଥିଲି ବ୍ଲକ୍ — ମହିଳା ସଂକୀର୍ତ୍ତନ ଓ ଢୋଲ ଲୋକଦଳ',
+        subTitle: 'Block - Mathili — Women Kirtan Mandalis & Simal Tudu Folk Troupe',
+        src: 'assets/images/malkangiri-block-mathili-women-mandali-folk-troupe.jpg',
+        desc: 'Mathili Block collage highlighting women sankirtan mandalis in pink and yellow sarees alongside the Simal Tudu traditional dhol and tribal folk dance troupe.',
+        year: '2025'
       }
     ],
-    videoCount: 3,
+    videoCount: 2,
     videos: [
-      {
-        id: 'koraput-video-3',
-        title: 'କୋରାପୁଟ ବିଶାଳ ସମାବେଶ ଓ ଗଣମାଧ୍ୟମ ବକ୍ତବ୍ୟ — ଅଧ୍ୟକ୍ଷ ଶ୍ରୀ ସିଦ୍ଧାର୍ଥ ଶଙ୍କର ସ୍ୱାଇଁ (Koraput Press & Seva Samavesh)',
-        subTitle: 'Media Address (OTV, Kalinga TV, Argus, Kanak News) before 1,000+ Karmakartas & Women Devotees',
-        src: 'assets/videos/koraput-press-address-seva-samavesh.mp4',
-        poster: 'assets/images/koraput-press-address-seva-samavesh-poster.jpg',
-        desc: 'Full 04m 25s live media address from the massive Koraput congregation with State President Sri Sidhartha Sankar Swain and Mo Adhikara Seva Trust leadership speaking to OTV, Kalinga TV, Argus News, Kanak News, MK News & BE News before thousands of women devotees in pink sarees, detailing grassroots education, healthcare, and welfare outreach across all 14 blocks of Koraput district.',
-        sizeBadge: '33 MB HD MP4'
-      },
       {
         id: 'mkg-video-2',
         title: 'ମାଲକାନଗିରି ଗ୍ରାମୀଣ ପାଦପ୍ରକ୍ଷାଳନ ସ୍ୱାଗତ, ତୁଳସୀ ଚଉରା ପ୍ରଣାମ ଓ ମନ୍ଦିର ପରିକ୍ରମା (Gramin Temple Yatra Video)',
@@ -351,8 +406,17 @@ let cityChaptersData = [
         year: '2024'
       }
     ],
-    videoCount: 2,
+    videoCount: 3,
     videos: [
+      {
+        id: 'koraput-video-3',
+        title: 'କୋରାପୁଟ ବିଶାଳ ସମାବେଶ ଓ ଗଣମାଧ୍ୟମ ବକ୍ତବ୍ୟ — ଅଧ୍ୟକ୍ଷ ଶ୍ରୀ ସିଦ୍ଧାର୍ଥ ଶଙ୍କର ସ୍ୱାଇଁ (Koraput Press & Seva Samavesh)',
+        subTitle: 'Media Address (OTV, Kalinga TV, Argus, Kanak News) before 1,000+ Karmakartas & Women Devotees',
+        src: 'assets/videos/koraput-press-address-seva-samavesh.mp4',
+        poster: 'assets/images/koraput-press-address-seva-samavesh-poster.jpg',
+        desc: 'Full 04m 25s live media address from the massive Koraput congregation with State President Sri Sidhartha Sankar Swain and Mo Adhikara Seva Trust leadership speaking to OTV, Kalinga TV, Argus News, Kanak News, MK News & BE News before thousands of women devotees in pink sarees, detailing grassroots education, healthcare, and welfare outreach across all 14 blocks of Koraput district.',
+        sizeBadge: '33 MB HD MP4'
+      },
       {
         id: 'koraput-video-2',
         title: 'ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ଓ ଲୋକ କଳା ମହାସମାବେଶ (Jeypore Mahasamabesa - UD Media News)',
@@ -1261,6 +1325,110 @@ let activitiesData = [
     desc: 'Authentic ground video from the Malkangiri District Samabesa featuring President Sri Sidhartha Sankar Swain, sevaks, and local devotees in grand Harinam Sankirtan procession with traditional mridanga and dhol.',
     location: 'Malkangiri Town, Malkangiri',
     tags: ['Malkangiri', 'Maha Samabesa', 'Live Video', 'Nagar Sankirtan']
+  },
+  {
+    id: 'photo-malkangiri-7',
+    title: 'ମାଲକାନଗିରି ଜିଲ୍ଲା ନେତୃତ୍ୱ — ସଭାପତି ଓ ସମ୍ପାଦକ (District Leadership)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'satsang',
+    categoryLabel: 'District Leadership',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-district-leadership-president-secretary.jpg',
+    desc: 'Malkangiri District unit leadership record featuring District President Sri Ramachandra Gouda and District Secretary Sri Rama Chandra Majhi beside the sacred Tulasi Chaura.',
+    location: 'Malkangiri District Headquarters',
+    tags: ['Malkangiri', 'Leadership', 'President', 'Secretary', 'Tulasi Chaura']
+  },
+  {
+    id: 'photo-malkangiri-8',
+    title: 'ଚିତ୍ରକୋଣ୍ଡା ବ୍ଲକ୍ — ସଂକୀର୍ତ୍ତନ ମଣ୍ଡଳୀ ଓ ଲୋକକଳା ଦଳ (Chitrakonda Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'lok-kala',
+    categoryLabel: 'Block Sankirtan & Lok Kala',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-chitrakonda-mandali-folk-arts.jpg',
+    desc: 'Official Chitrakonda Block Parishad sheet documenting village kirtan mandalis, temple gatherings, and traditional tribal folk dance troupes across Chitrakonda.',
+    location: 'Chitrakonda Block, Malkangiri',
+    tags: ['Malkangiri', 'Chitrakonda', 'Sankirtan Mandali', 'Lok Kala', 'Tribal Folk Dance']
+  },
+  {
+    id: 'photo-malkangiri-9',
+    title: 'ଖଇରପୁଟ ବ୍ଲକ୍ — ମା’ ମଉଳି ମଣ୍ଡଳୀ ଓ ବଣ୍ଡା ପରମ୍ପରା (Khairput Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'lok-kala',
+    categoryLabel: 'Block Sankirtan & Bonda Heritage',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-khairput-mandali-bonda-heritage.jpg',
+    desc: 'Khairput Block documentation sheet featuring Maa Mauli Sankirtan Mandali Kata Meta (02-05-2025), community kirtan assemblies, and traditional Bonda folk dance.',
+    location: 'Khairput & Kata Meta, Malkangiri',
+    tags: ['Malkangiri', 'Khairput', 'Kata Meta', 'Bonda Heritage', 'Maa Mauli Mandali']
+  },
+  {
+    id: 'photo-malkangiri-10',
+    title: 'କାଲିମେଳା ବ୍ଲକ୍ — ହରିନାମ ସଂକୀର୍ତ୍ତନ ଓ ବଣ୍ଡା ନୃତ୍ୟ (Kalimela Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'lok-kala',
+    categoryLabel: 'Block Sankirtan & Bonda Dance',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-kalimela-sankirtan-bonda-dance.jpg',
+    desc: 'Kalimela Block Parishad sheet displaying Harinam Sankirtan congregations, saree-clad mridanga troupes, traditional Bonda Dance, and indigenous cultural costumes.',
+    location: 'Kalimela Block, Malkangiri',
+    tags: ['Malkangiri', 'Kalimela', 'Bonda Dance', 'Mridanga', 'Harinam Sankirtan']
+  },
+  {
+    id: 'photo-malkangiri-11',
+    title: 'ମାଲକାନଗିରି ବ୍ଲକ୍ — ମଣ୍ଡଳୀ ସମାବେଶ ଓ ବାଦ୍ୟକର ଦଳ (Malkanagiri Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'sankirtan',
+    categoryLabel: 'Block Mandali & Percussion',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-malkanagiri-mandali-drummers.jpg',
+    desc: 'Malkanagiri Block compilation showcasing stage assemblies, temple groups, white-plumed traditional drummers and dancers, and women kirtan mandalis.',
+    location: 'Malkanagiri Block, Malkangiri',
+    tags: ['Malkangiri', 'Malkanagiri Block', 'Women Mandali', 'Traditional Drummers']
+  },
+  {
+    id: 'photo-malkangiri-12',
+    title: 'କୋରୁକୋଣ୍ଡା ବ୍ଲକ୍ — ପ୍ରମାଣପତ୍ର ବଣ୍ଟନ ଓ ଲୋକନୃତ୍ୟ (Korukonda Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'satsang',
+    categoryLabel: 'Mandali Felicitations & Folk Arts',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-korukonda-certificates-folk-arts.jpg',
+    desc: 'Korukonda Block documentation collage highlighting Parishad certificate lineups, temple kirtan groups, and traditional Bonda and indigenous folk troupes.',
+    location: 'Korukonda Block, Malkangiri',
+    tags: ['Malkangiri', 'Korukonda', 'Certificates', 'Bonda Folk Arts']
+  },
+  {
+    id: 'photo-malkangiri-13',
+    title: 'ପଡ଼ିଆ ବ୍ଲକ୍ — ମଣ୍ଡଳୀ ପ୍ରମାଣପତ୍ର ଓ ଆଦିବାସୀ ସଂସ୍କୃତି (Podia Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'satsang',
+    categoryLabel: 'Mandali Certificates & Heritage',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-podia-certificates-mandali.jpg',
+    desc: 'Podia Block Parishad compilation showcasing official mandali certificate distribution lineups, pandal leaders, and local tribal cultural heritage.',
+    location: 'Podia Block, Malkangiri',
+    tags: ['Malkangiri', 'Podia', 'Certificates', 'Mandali Seva', 'Tribal Heritage']
+  },
+  {
+    id: 'photo-malkangiri-14',
+    title: 'ମାଥିଲି ବ୍ଲକ୍ — ମହିଳା ସଂକୀର୍ତ୍ତନ ଓ ସିମଲ ଟୁଡୁ ଲୋକଦଳ (Mathili Block)',
+    city: 'Malkangiri',
+    cityKey: 'malkangiri',
+    category: 'lok-kala',
+    categoryLabel: 'Women Mandali & Folk Troupe',
+    year: '2025',
+    imageSrc: 'assets/images/malkangiri-block-mathili-women-mandali-folk-troupe.jpg',
+    desc: 'Mathili Block collage highlighting women sankirtan mandalis in pink and yellow sarees alongside the Simal Tudu traditional dhol and tribal folk dance troupe.',
+    location: 'Mathili Block, Malkangiri',
+    tags: ['Malkangiri', 'Mathili', 'Women Mandali', 'Simal Tudu', 'Dhol Folk Dance']
   },
 
   // 3. Koraput (Real Photos from Official District Samabesa)
