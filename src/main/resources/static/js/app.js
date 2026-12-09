@@ -240,8 +240,17 @@ let cityChaptersData = [
         desc: 'Devotees and committee members offering pranam and discussing district-wide expansion of village Sankirtan mandalis and Loka Kala preservation.'
       }
     ],
-    videoCount: 2,
+    videoCount: 3,
     videos: [
+      {
+        id: 'koraput-video-3',
+        title: 'କୋରାପୁଟ ବିଶାଳ ସମାବେଶ ଓ ଗଣମାଧ୍ୟମ ବକ୍ତବ୍ୟ — ଅଧ୍ୟକ୍ଷ ଶ୍ରୀ ସିଦ୍ଧାର୍ଥ ଶଙ୍କର ସ୍ୱାଇଁ (Koraput Press & Seva Samavesh)',
+        subTitle: 'Media Address (OTV, Kalinga TV, Argus, Kanak News) before 1,000+ Karmakartas & Women Devotees',
+        src: 'assets/videos/koraput-press-address-seva-samavesh.mp4',
+        poster: 'assets/images/koraput-press-address-seva-samavesh-poster.jpg',
+        desc: 'Full 04m 25s live media address from the massive Koraput congregation with State President Sri Sidhartha Sankar Swain and Mo Adhikara Seva Trust leadership speaking to OTV, Kalinga TV, Argus News, Kanak News, MK News & BE News before thousands of women devotees in pink sarees, detailing grassroots education, healthcare, and welfare outreach across all 14 blocks of Koraput district.',
+        sizeBadge: '33 MB HD MP4'
+      },
       {
         id: 'mkg-video-2',
         title: 'ମାଲକାନଗିରି ଗ୍ରାମୀଣ ପାଦପ୍ରକ୍ଷାଳନ ସ୍ୱାଗତ, ତୁଳସୀ ଚଉରା ପ୍ରଣାମ ଓ ମନ୍ଦିର ପରିକ୍ରମା (Gramin Temple Yatra Video)',
@@ -1339,6 +1348,23 @@ let activitiesData = [
     desc: 'Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.',
     location: 'District Cultural Awareness Venue, Koraput',
     tags: ['Koraput', 'Argus News', 'Live Video', 'Chadeia Dance', 'Lok Kala']
+  },
+
+  {
+    id: 'photo-koraput-video-3',
+    title: 'କୋରାପୁଟ ବିଶାଳ ସମାବେଶ ଓ ଗଣମାଧ୍ୟମ ବକ୍ତବ୍ୟ — ଅଧ୍ୟକ୍ଷ ଶ୍ରୀ ସିଦ୍ଧାର୍ଥ ଶଙ୍କର ସ୍ୱାଇଁ (Live Video)',
+    city: 'Koraput',
+    cityKey: 'koraput',
+    category: 'satsang',
+    categoryLabel: '🎥 Live HD Video (Media Address)',
+    year: '2025',
+    imageSrc: 'assets/images/koraput-press-address-seva-samavesh-poster.jpg',
+    videoSrc: 'assets/videos/koraput-press-address-seva-samavesh.mp4',
+    isVideo: true,
+    sizeBadge: '33 MB HD MP4',
+    desc: 'Full 04m 25s live media address from the massive Koraput congregation with State President Sri Sidhartha Sankar Swain speaking to OTV, Kalinga TV, Argus News, Kanak News & MK News before thousands of women devotees in pink sarees, outlining welfare & education seva across all 14 blocks of Koraput.',
+    location: 'Koraput District Congregation Ground',
+    tags: ['Koraput', 'Press Address', 'Live Video', 'Seva Trust', '14 Blocks', 'Media Coverage']
   },
 
   // 4. Nabarangpur (Real Photos from Official District Samabesa)
@@ -3048,7 +3074,7 @@ window.openDistrictGallery = function(cityId, initialTab = 'photos') {
               <span>🎥 ${videos.length} Live HD Broadcast Video${videos.length > 1 ? 's' : ''} Available for ${cityName}</span>
             </div>
             <div style="color: var(--text-light); font-size: 0.88rem; margin-top: 0.35rem; line-height: 1.45;">
-              ${cityId === 'puri' ? 'Includes Argus News telecasts & live Srimandir Singhadwara Continuous Sankirtan Shubarambha videos (6 total HD clips).' : (cityId === 'koraput' ? 'Includes UD Media News Jeypore Dussehra Padia Mahasamabesa with MLA Shri Tara Prasad Bahinipati (38 MB) & Argus News Tribal Folk Dance broadcast (44 MB).' : (cityId === 'malkangiri' ? 'Includes Malkangiri Gramin Padaprakshalan & Temple Parikrama Yatra (33 MB) & District Maha Sankirtan Samabesa (18 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`))}
+              ${cityId === 'puri' ? 'Includes Argus News telecasts & live Srimandir Singhadwara Continuous Sankirtan Shubarambha videos (6 total HD clips).' : (cityId === 'koraput' ? 'Includes Koraput Press Address & Massive Seva Samavesh (33 MB), UD Media Jeypore Mahasamabesa with MLA Tara Prasad Bahinipati (38 MB) & Argus News Folk Dance (44 MB).' : (cityId === 'malkangiri' ? 'Includes Malkangiri Gramin Padaprakshalan & Temple Parikrama Yatra (33 MB) & District Maha Sankirtan Samabesa (18 MB).' : `Watch live video darshan of ${cityName} district sankirtan and cultural seva.`))}
             </div>
           </div>
           <button type="button" class="btn-primary" onclick="switchDistrictTab('video')" style="padding: 0.55rem 1.35rem; font-size: 0.92rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 0.45rem;">

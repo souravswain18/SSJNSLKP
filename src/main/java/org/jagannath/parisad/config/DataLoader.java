@@ -205,6 +205,15 @@ public class DataLoader implements CommandLineRunner {
                         Arrays.asList("Koraput", "Argus News", "Live Video", "Chadeia Dance", "Lok Kala"))
                 ));
             }
+                        if (photoRepository.findByCityKey("koraput").stream().noneMatch(p -> "photo-koraput-video-3".equals(p.getPhotoKey()))) {
+                photoRepository.save(
+                    new ActivityPhoto("photo-koraput-video-3", "କୋରାପୁଟ ବିଶାଳ ସମାବେଶ ଓ ଗଣମାଧ୍ୟମ ବକ୍ତବ୍ୟ — ଅଧ୍ୟକ୍ଷ ଶ୍ରୀ ସିଦ୍ଧାର୍ଥ ଶଙ୍କର ସ୍ୱାଇଁ (Live Video)", "Koraput", "koraput",
+                        "satsang", "🎥 Live HD Video (Media Address)", "2025", "assets/images/koraput-press-address-seva-samavesh-poster.jpg",
+                        "Full 04m 25s live media address from the massive Koraput congregation with State President Sri Sidhartha Sankar Swain speaking to OTV, Kalinga TV, Argus News, Kanak News & MK News before thousands of women devotees in pink sarees, outlining welfare & education seva across all 14 blocks of Koraput.",
+                        "Koraput District Congregation Ground",
+                        Arrays.asList("Koraput", "Press Address", "Live Video", "Seva Trust", "14 Blocks", "Media Coverage"))
+                );
+            }
                         if (photoRepository.findByCityKey("khordha").size() < 4) {
                 photoRepository.saveAll(Arrays.asList(
                     new ActivityPhoto("photo-khordha-3", "୮ମ ରାଜ୍ୟସ୍ତରୀୟ ପୁସ୍ତକ ମହୋତ୍ସବ ଉଦଘାଟନ — ପାରମ୍ପରିକ ଲୋକକଳା ଦଳ", "Khordha", "khordha",
@@ -639,6 +648,11 @@ public class DataLoader implements CommandLineRunner {
                 "Official television broadcast on Argus News: Traditional Chadeia-Chadeiani tribal folk dance awareness performance showcasing indigenous artistes, folk music, and cultural revival under the patronage of Sri Sri Jagannath Nam Sankirtan Loka Kala Parishad Odisha.",
                 "District Cultural Awareness Venue, Koraput",
                 Arrays.asList("Koraput", "Argus News", "Live Video", "Chadeia Dance", "Lok Kala")),
+            new ActivityPhoto("photo-koraput-video-3", "କୋରାପୁଟ ବିଶାଳ ସମାବେଶ ଓ ଗଣମାଧ୍ୟମ ବକ୍ତବ୍ୟ — ଅଧ୍ୟକ୍ଷ ଶ୍ରୀ ସିଦ୍ଧାର୍ଥ ଶଙ୍କର ସ୍ୱାଇଁ (Live Video)", "Koraput", "koraput",
+                "satsang", "🎥 Live HD Video (Media Address)", "2025", "assets/images/koraput-press-address-seva-samavesh-poster.jpg",
+                "Full 04m 25s live media address from the massive Koraput congregation with State President Sri Sidhartha Sankar Swain speaking to OTV, Kalinga TV, Argus News, Kanak News & MK News before thousands of women devotees in pink sarees, outlining welfare & education seva across all 14 blocks of Koraput.",
+                "Koraput District Congregation Ground",
+                Arrays.asList("Koraput", "Press Address", "Live Video", "Seva Trust", "14 Blocks", "Media Coverage")),
 
             // 4. Nabarangpur (Real Photos from Official District Samabesa)
             new ActivityPhoto("photo-nabrangpur-1", "ଜିଲ୍ଲାସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ଓ ଲୋକ କଳା ମହା ଶୋଭାଯାତ୍ରା", "Nabarangpur", "nabrangpur",
