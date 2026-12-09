@@ -257,6 +257,17 @@ public class DataLoader implements CommandLineRunner {
                         Arrays.asList("Puri", "Srimandir", "Banner Launch", "Live Video", "Badadanda"))
                 ));
             }
+            if (photoRepository.findByCityKey("puri").stream().noneMatch(p -> "photo-puri-video-5".equals(p.getPhotoKey()))) {
+                photoRepository.save(
+                    new ActivityPhoto("photo-puri-video-5",
+                        "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଧ୍ୟା ମହାସଂକୀର୍ତ୍ତନ, ବିଶାଳ ଶ୍ରୀରାମ ବିଗ୍ରହ ଦର୍ଶନ ଓ ମଣ୍ଡପ ପୂଜା (Live Video)",
+                        "Puri Dham", "puri", "sankirtan", "🎥 Live HD Video (Mandap & Darshan)", "2025",
+                        "assets/images/puri-sankirtan-ram-mandir-mandap-poster.jpg",
+                        "Evening devotional gathering (01m 31s) in Puri showcasing thousands of devotees before a grand Sri Rama Vigraha, garlanded mandap pillared hall, elders leading Harinam Sankirtan chants, homa-kunda, deepa, and temple puja rituals.",
+                        "Mandap Peetha, Puri Dham",
+                        Arrays.asList("Puri", "Sri Rama Darshan", "Mandap Sankirtan", "Live Video", "Sandhya Puja"))
+                );
+            }
                         if (photoRepository.findByCityKey("koraput").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
                 photoRepository.saveAll(Arrays.asList(
                     new ActivityPhoto("photo-koraput-video-1", "ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ମହାସମାବେଶ — ବିଧାୟକ ତାରା ପ୍ରସାଦ ବାହିନୀପତି (Live Video)", "Koraput", "koraput",
@@ -619,6 +630,13 @@ public class DataLoader implements CommandLineRunner {
                 "Live ground darshan (37s) showing devotees holding the official Parishad banner for the continuous Harinam Sankirtan mission at Srikhetra Puri Sri Jagannath Mandir.",
                 "Badadanda & Srimandir East Gate, Puri",
                 Arrays.asList("Puri", "Srimandir", "Banner Launch", "Live Video", "Badadanda")),
+            new ActivityPhoto("photo-puri-video-5",
+                "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଧ୍ୟା ମହାସଂକୀର୍ତ୍ତନ, ବିଶାଳ ଶ୍ରୀରାମ ବିଗ୍ରହ ଦର୍ଶନ ଓ ମଣ୍ଡପ ପୂଜା (Live Video)",
+                "Puri Dham", "puri", "sankirtan", "🎥 Live HD Video (Mandap & Darshan)", "2025",
+                "assets/images/puri-sankirtan-ram-mandir-mandap-poster.jpg",
+                "Evening devotional gathering (01m 31s) in Puri showcasing thousands of devotees before a grand Sri Rama Vigraha, garlanded mandap pillared hall, elders leading Harinam Sankirtan chants, homa-kunda, deepa, and temple puja rituals.",
+                "Mandap Peetha, Puri Dham",
+                Arrays.asList("Puri", "Sri Rama Darshan", "Mandap Sankirtan", "Live Video", "Sandhya Puja")),
 
             // 2. Malkangiri (Authentic Ground Meeting Photos)
             new ActivityPhoto("photo-malkangiri-1", 

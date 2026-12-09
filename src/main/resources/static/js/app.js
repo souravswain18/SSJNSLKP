@@ -129,6 +129,7 @@ let cityChaptersData = [
         year: '2025'
       }
     ],
+    videoCount: 7,
     videos: [
       {
         id: 'puri-video-1',
@@ -179,6 +180,15 @@ let cityChaptersData = [
         poster: 'assets/images/puri-srimandir-sankirtan-banner-poster.jpg',
         desc: 'Live ground darshan (37s) showing devotees holding the official Parishad banner for the continuous Harinam Sankirtan mission at Srikhetra Puri Sri Jagannath Mandir, joyfully singing Hare Krishna Hare Rama with mridanga and kartal along Badadanda.',
         sizeBadge: '27 MB HD MP4'
+      },
+      {
+        id: 'puri-video-7',
+        title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଧ୍ୟା ମହାସଂକୀର୍ତ୍ତନ, ବିଶାଳ ଶ୍ରୀରାମ ବିଗ୍ରହ ଦର୍ଶନ ଓ ମଣ୍ଡପ ପୂଜାର୍ଚ୍ଚନା (Puri Mandap Sankirtan - Part 7)',
+        subTitle: 'Evening Congregational Prayer, Towering Sri Rama Vigraha Darshan & Sacred Mandap Rituals',
+        src: 'assets/videos/puri-sankirtan-ram-mandir-mandap-darshan.mp4',
+        poster: 'assets/images/puri-sankirtan-ram-mandir-mandap-poster.jpg',
+        desc: 'Evening devotional darshan (01m 31s) from Puri featuring thousands of gathered devotees in open courtyard congregation around a towering illuminated Sri Rama Vigraha, sacred mandap pillars decorated with garlands, elders and Parishad leadership leading Harinam Sankirtan chants, holy homa-kunda, deepa, and ceremonial puja shrine worship.',
+        sizeBadge: '8 MB HD MP4'
       }
     ]
   },
@@ -1213,6 +1223,22 @@ let activitiesData = [
     desc: 'Live ground darshan (37s) showing devotees holding the official Parishad banner for the continuous Harinam Sankirtan mission at Srikhetra Puri Sri Jagannath Mandir.',
     location: 'Badadanda & Srimandir East Gate, Puri',
     tags: ['Puri', 'Srimandir', 'Banner Launch', 'Live Video', 'Badadanda']
+  },
+  {
+    id: 'photo-puri-video-5',
+    title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଧ୍ୟା ମହାସଂକୀର୍ତ୍ତନ, ବିଶାଳ ଶ୍ରୀରାମ ବିଗ୍ରହ ଦର୍ଶନ ଓ ମଣ୍ଡପ ପୂଜା (Live Video)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (Mandap & Darshan)',
+    year: '2025',
+    imageSrc: 'assets/images/puri-sankirtan-ram-mandir-mandap-poster.jpg',
+    videoSrc: 'assets/videos/puri-sankirtan-ram-mandir-mandap-darshan.mp4',
+    isVideo: true,
+    sizeBadge: '8 MB HD MP4',
+    desc: 'Evening devotional gathering (01m 31s) in Puri showcasing thousands of devotees before a grand Sri Rama Vigraha, garlanded mandap pillared hall, elders leading Harinam Sankirtan chants, homa-kunda, deepa, and temple puja rituals.',
+    location: 'Mandap Peetha, Puri Dham',
+    tags: ['Puri', 'Sri Rama Darshan', 'Mandap Sankirtan', 'Live Video', 'Sandhya Puja']
   },
   // 2. Malkangiri (Authentic Ground Meeting Photos)
   {
