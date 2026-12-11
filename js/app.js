@@ -46,7 +46,7 @@ let cityChaptersData = [
       'Continuous Ananda Bazar Mahaprasad distribution to sadhus & pilgrims',
       'Kartik Niyam Seva Akhanda Kirtan & Traditional Bhajan Samaroh'
     ],
-    photoCount: 10,
+    photoCount: 14,
     photos: [
       {
         id: 'puri-photo-1',
@@ -127,9 +127,41 @@ let cityChaptersData = [
         src: 'assets/images/puri-dignitary-invitation-uttariya.jpg',
         desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to Puri District Collector & Magistrate Sri Dibyajyoti Parida, IAS for Srikhetra Puri Harinam Sankirtan programmes.',
         year: '2025'
+      },
+      {
+        id: 'puri-photo-11',
+        title: 'ନୀଳାଚଳ ଆଶ୍ରମରେ ସାଧୁସନ୍ଥ ଓ ଭକ୍ତବୃନ୍ଦଙ୍କ ମହାପ୍ରସାଦ ଅନ୍ନଦାନ ସେବା (ପଂକ୍ତି ଭୋଜନ)',
+        subTitle: 'Sri Sri Nilachala Ashram — Disciplined Pangat Annadan Seva for Sadhus & Devotees',
+        src: 'assets/images/puri-nilachala-mahaprasad-annadan-seva-1.jpg',
+        desc: 'Sadhus, saints, youth sevaks, and devotees seated in orderly pangat rows inside the decorated ashram courtyard receiving warm sacred Mahaprasad & Annadan Seva in Puri.',
+        year: '2026'
+      },
+      {
+        id: 'puri-photo-12',
+        title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଥସମାବେଶ ଓ ସାମୂହିକ ପ୍ରସାଦ ସେବନ ପଂକ୍ତି',
+        subTitle: 'Srikhetra Sadhu & Bhakta Community Mahaprasad Pangat Seva',
+        src: 'assets/images/puri-nilachala-mahaprasad-annadan-seva-2.jpg',
+        desc: 'Senior saffron-clad saints, Vaishnava devotees, and local youths dining together with reverence on brass thalis in congregational Mahaprasad seva at Puri.',
+        year: '2026'
+      },
+      {
+        id: 'puri-photo-13',
+        title: 'ପବିତ୍ର ମଠ ପ୍ରାଙ୍ଗଣରେ କଦଳୀ ପତ୍ରରେ ସାଧୁସନ୍ଥ ମହାପ୍ରସାଦ ସେବା',
+        subTitle: 'Traditional Puri Matha Courtyard — Sadhu Sammelan & Banana-Leaf Prasad Seva',
+        src: 'assets/images/puri-matha-sadhu-sammelan-prasad-seva.jpg',
+        desc: 'Venerable saints, Vaishnavas, and elders seated upon traditional banana leaves inside an ancient whitewashed Puri Matha courtyard beneath sacred Tulasi and coconut palms.',
+        year: '2026'
+      },
+      {
+        id: 'puri-photo-14',
+        title: 'ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ ୩୪ ଅଙ୍କ ଶିଳାସ୍ତମ୍ଭ ସ୍ଥାପନା ଓ ପବିତ୍ର ପୂଜା ସେବା',
+        subTitle: 'Historic Plaque Dedication ("Gajapati Dibyasingha Deba 34 Anka") & Shrine Pedestal Consecration',
+        src: 'assets/images/puri-gajapati-divyasingha-deba-shila-stambha-seva.jpg',
+        desc: 'Parishad State President Sri Sidhartha Sankar Swain and devotees holding an engraved Odia marble plaque ("ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ • ୩୪ ଅଙ୍କ ଶେଷ ୩୧ ଦିନ • ୦୪.୧୧.୨୬") alongside a senior sadhu consecrating a stone pedestal in Puri.',
+        year: '2026'
       }
     ],
-    videoCount: 7,
+    videoCount: 10,
     videos: [
       {
         id: 'puri-video-1',
@@ -189,6 +221,33 @@ let cityChaptersData = [
         poster: 'assets/images/puri-sankirtan-ram-mandir-mandap-poster.jpg',
         desc: 'Evening devotional darshan (01m 31s) from Puri featuring thousands of gathered devotees in open courtyard congregation around a towering illuminated Sri Rama Vigraha, sacred mandap pillars decorated with garlands, elders and Parishad leadership leading Harinam Sankirtan chants, holy homa-kunda, deepa, and ceremonial puja shrine worship.',
         sizeBadge: '8 MB HD MP4'
+      },
+      {
+        id: 'puri-video-8',
+        title: '‘ଆର୍ଗସ ନ୍ୟୁଜ’ — ଏଣିକି ପୁରୀରେ ଦୈନିକ ହେବ ନାମ ସଂକୀର୍ତ୍ତନ (ବଡ଼ସନ୍ଥ ମଠ ସାମ୍ବାଦିକ ସମ୍ମିଳନୀ)',
+        subTitle: 'Argus News Telecast — Press Meet at Badasantha Matha Announcing Daily Harinam Sankirtan Across 314 Blocks',
+        src: 'assets/videos/puri-argus-news-daily-sankirtan-badasantha-matha.mp4',
+        poster: 'assets/images/puri-argus-news-daily-sankirtan-badasantha-matha-poster.jpg',
+        desc: 'Official Argus News television broadcast (01m 31s): At Badasantha Matha in Puri, Matha Mahanta Sri Dibyananda Maharaj and Parishad Working President Sri Sidhartha Sankar Swain announce daily Harinam Sankirtan with 150–200 visiting devotees and participation from all 314 blocks of Odisha.',
+        sizeBadge: '18 MB HD MP4'
+      },
+      {
+        id: 'puri-video-9',
+        title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ନଗର ସଂକୀର୍ତ୍ତନ ଓ ପବିତ୍ର ଧ୍ୱଜା ଶୋଭାଯାତ୍ରା (Nagar Sankirtan Procession)',
+        subTitle: 'Vibrant Youth Mandali Street Procession with Sacred Saffron Flags & Official Parishad Banner',
+        src: 'assets/videos/puri-sankirtan-nagar-shobhayatra-street.mp4',
+        poster: 'assets/images/puri-sankirtan-nagar-shobhayatra-street-poster.jpg',
+        desc: 'Authentic ground clip showing synchronized rows of kirtan youth artistes in yellow dhotis and red kurtas marching along Puri town streets with saffron-red flags and the official Parishad banner.',
+        sizeBadge: '1.4 MB HD MP4'
+      },
+      {
+        id: 'puri-video-10',
+        title: 'ଶ୍ରୀକ୍ଷେତ୍ର ମହୋଦଧି ଗୋବିନ୍ଦ ଦ୍ୱାଦଶୀ ପବିତ୍ର ସ୍ନାନ ଓ ୧୦୮ କୁମ୍ଭ ପଞ୍ଚାମୃତ ଅର୍ପଣ (OTV Coverage)',
+        subTitle: 'OdishaTV Broadcast — Sadhu-Santha & Parishad Leadership Holy Mahodadhi Snana with Agyanmala & Srifala',
+        src: 'assets/videos/puri-mahodadhi-gobinda-dwadashi-panchamruta-snana-otv.mp4',
+        poster: 'assets/images/puri-mahodadhi-gobinda-dwadashi-panchamruta-snana-otv-poster.jpg',
+        desc: 'Full 04m 28s OdishaTV (OTV) ground report from Puri Mahodadhi Sea Beach on sacred Gobinda Dwadashi: Barachhata Matha Mahavir Vigraha, Mahaprabhu Agyanmala, and 108 Kumbha Panchamruta procession led by senior saints alongside State President Sri Sidhartha Sankar Swain offering Srifala & flowers to Mahodadhi Sagar before holy snana.',
+        sizeBadge: '51 MB HD MP4'
       }
     ]
   },
@@ -1239,6 +1298,106 @@ let activitiesData = [
     desc: 'Evening devotional gathering (01m 31s) in Puri showcasing thousands of devotees before a grand Sri Rama Vigraha, garlanded mandap pillared hall, elders leading Harinam Sankirtan chants, homa-kunda, deepa, and temple puja rituals.',
     location: 'Mandap Peetha, Puri Dham',
     tags: ['Puri', 'Sri Rama Darshan', 'Mandap Sankirtan', 'Live Video', 'Sandhya Puja']
+  },
+  {
+    id: 'photo-puri-8',
+    title: 'ନୀଳାଚଳ ଆଶ୍ରମରେ ସାଧୁସନ୍ଥ ଓ ଭକ୍ତବୃନ୍ଦଙ୍କ ମହାପ୍ରସାଦ ଅନ୍ନଦାନ ସେବା (ପଂକ୍ତି ଭୋଜନ)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'annadan',
+    categoryLabel: 'Annadan & Prasad Seva',
+    year: '2026',
+    imageSrc: 'assets/images/puri-nilachala-mahaprasad-annadan-seva-1.jpg',
+    desc: 'Sadhus, saints, youth sevaks, and devotees seated in orderly pangat rows inside the decorated ashram courtyard receiving warm sacred Mahaprasad & Annadan Seva in Puri.',
+    location: 'Nilachala Ashram, Puri Dham',
+    tags: ['Puri', 'Annadan', 'Mahaprasad', 'Sadhu Seva', 'Pangat']
+  },
+  {
+    id: 'photo-puri-9',
+    title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଥସମାବେଶ ଓ ସାମୂହିକ ପ୍ରସାଦ ସେବନ ପଂକ୍ତି',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'annadan',
+    categoryLabel: 'Annadan & Prasad Seva',
+    year: '2026',
+    imageSrc: 'assets/images/puri-nilachala-mahaprasad-annadan-seva-2.jpg',
+    desc: 'Senior saffron-clad saints, Vaishnava devotees, and local youths dining together with reverence on brass thalis in congregational Mahaprasad seva at Puri.',
+    location: 'Nilachala Ashram, Puri Dham',
+    tags: ['Puri', 'Annadan', 'Saints', 'Community Seva']
+  },
+  {
+    id: 'photo-puri-10',
+    title: 'ପବିତ୍ର ମଠ ପ୍ରାଙ୍ଗଣରେ କଦଳୀ ପତ୍ରରେ ସାଧୁସନ୍ଥ ମହାପ୍ରସାଦ ସେବା',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'annadan',
+    categoryLabel: 'Matha Prasad Seva',
+    year: '2026',
+    imageSrc: 'assets/images/puri-matha-sadhu-sammelan-prasad-seva.jpg',
+    desc: 'Venerable saints, Vaishnavas, and elders seated upon traditional banana leaves inside an ancient whitewashed Puri Matha courtyard beneath sacred Tulasi and coconut palms.',
+    location: 'Ancient Matha Courtyard, Puri Dham',
+    tags: ['Puri', 'Matha Seva', 'Sadhu Sammelan', 'Banana Leaf Prasad']
+  },
+  {
+    id: 'photo-puri-11',
+    title: 'ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ ୩୪ ଅଙ୍କ ଶିଳାସ୍ତମ୍ଭ ସ୍ଥାପନା ଓ ପବିତ୍ର ପୂଜା ସେବା',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'satsang',
+    categoryLabel: 'Heritage Plaque & Consecration',
+    year: '2026',
+    imageSrc: 'assets/images/puri-gajapati-divyasingha-deba-shila-stambha-seva.jpg',
+    desc: 'Parishad State President Sri Sidhartha Sankar Swain and devotees holding an engraved Odia marble plaque ("ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ • ୩୪ ଅଙ୍କ ଶେଷ ୩୧ ଦିନ • ୦୪.୧୧.୨୬") alongside a senior sadhu consecrating a stone pedestal in Puri.',
+    location: 'Heritage Peetha, Puri Dham',
+    tags: ['Puri', 'Gajapati Dibyasingha Deba', 'Heritage Plaque', 'Consecration']
+  },
+  {
+    id: 'photo-puri-video-6',
+    title: '‘ଆର୍ଗସ ନ୍ୟୁଜ’ — ଏଣିକି ପୁରୀରେ ଦୈନିକ ହେବ ନାମ ସଂକୀର୍ତ୍ତନ (ବଡ଼ସନ୍ଥ ମଠ ସାମ୍ବାଦିକ ସମ୍ମିଳନୀ - Live Video)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live Broadcast Video (Argus News)',
+    year: '2026',
+    imageSrc: 'assets/images/puri-argus-news-daily-sankirtan-badasantha-matha-poster.jpg',
+    videoSrc: 'assets/videos/puri-argus-news-daily-sankirtan-badasantha-matha.mp4',
+    isVideo: true,
+    sizeBadge: '18 MB HD MP4',
+    desc: 'Official Argus News television broadcast (01m 31s) from Badasantha Matha, Puri featuring Matha Mahanta Sri Dibyananda Maharaj and Parishad Working President Sri Sidhartha Sankar Swain announcing daily Harinam Sankirtan across 314 blocks of Odisha.',
+    location: 'Badasantha Matha, Puri Dham',
+    tags: ['Puri', 'Argus News', 'Badasantha Matha', 'Live Video', 'Daily Sankirtan']
+  },
+  {
+    id: 'photo-puri-video-7',
+    title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ନଗର ସଂକୀର୍ତ୍ତନ ଓ ପବିତ୍ର ଧ୍ୱଜା ଶୋଭାଯାତ୍ରା (Live Video)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'sankirtan',
+    categoryLabel: '🎥 Live HD Video (Nagar Shobhayatra)',
+    year: '2026',
+    imageSrc: 'assets/images/puri-sankirtan-nagar-shobhayatra-street-poster.jpg',
+    videoSrc: 'assets/videos/puri-sankirtan-nagar-shobhayatra-street.mp4',
+    isVideo: true,
+    sizeBadge: '1.4 MB HD MP4',
+    desc: 'Authentic ground clip showing synchronized rows of kirtan youth artistes in yellow dhotis and red kurtas marching with saffron-red flags and the official Parishad banner.',
+    location: 'Main Avenue, Puri',
+    tags: ['Puri', 'Nagar Sankirtan', 'Shobhayatra', 'Live Video', 'Youth Mandali']
+  },
+  {
+    id: 'photo-puri-video-8',
+    title: 'ଶ୍ରୀକ୍ଷେତ୍ର ମହୋଦଧି ଗୋବିନ୍ଦ ଦ୍ୱାଦଶୀ ପବିତ୍ର ସ୍ନାନ ଓ ୧୦୮ କୁମ୍ଭ ପଞ୍ଚାମୃତ ଅର୍ପଣ — OTV (Live Video)',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'satsang',
+    categoryLabel: '🎥 Live Broadcast Video (OTV News)',
+    year: '2026',
+    imageSrc: 'assets/images/puri-mahodadhi-gobinda-dwadashi-panchamruta-snana-otv-poster.jpg',
+    videoSrc: 'assets/videos/puri-mahodadhi-gobinda-dwadashi-panchamruta-snana-otv.mp4',
+    isVideo: true,
+    sizeBadge: '51 MB HD MP4',
+    desc: 'Full 04m 28s OdishaTV (OTV) ground broadcast from Puri Mahodadhi Sea Beach on Gobinda Dwadashi featuring Barachhata Matha Mahavir Vigraha, Mahaprabhu Agyanmala, 108 Kumbha Panchamruta procession, senior saints, and State President Sri Sidhartha Sankar Swain.',
+    location: 'Mahodadhi Sea Beach, Puri Dham',
+    tags: ['Puri', 'OTV News', 'Mahodadhi Snana', 'Gobinda Dwadashi', 'Live Video', 'Sadhu Sammelan']
   },
   // 2. Malkangiri (Authentic Ground Meeting Photos)
   {

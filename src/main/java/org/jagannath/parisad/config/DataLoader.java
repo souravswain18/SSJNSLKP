@@ -51,9 +51,9 @@ public class DataLoader implements CommandLineRunner {
                 chapterRepository.save(ch);
             }
         });
-                chapterRepository.findByCityKey("puri").ifPresent(ch -> {
-            if (ch.getPhotoCount() != 10) {
-                ch.setPhotoCount(10);
+        chapterRepository.findByCityKey("puri").ifPresent(ch -> {
+            if (ch.getPhotoCount() != 14) {
+                ch.setPhotoCount(14);
                 chapterRepository.save(ch);
             }
         });
@@ -279,6 +279,59 @@ public class DataLoader implements CommandLineRunner {
                         Arrays.asList("Puri", "Sri Rama Darshan", "Mandap Sankirtan", "Live Video", "Sandhya Puja"))
                 );
             }
+            if (photoRepository.findByCityKey("puri").stream().noneMatch(p -> "photo-puri-8".equals(p.getPhotoKey()))) {
+                photoRepository.saveAll(Arrays.asList(
+                    new ActivityPhoto("photo-puri-8",
+                        "ନୀଳାଚଳ ଆଶ୍ରମରେ ସାଧୁସନ୍ଥ ଓ ଭକ୍ତବୃନ୍ଦଙ୍କ ମହାପ୍ରସାଦ ଅନ୍ନଦାନ ସେବା (ପଂକ୍ତି ଭୋଜନ)",
+                        "Puri Dham", "puri", "annadan", "Annadan & Prasad Seva", "2026",
+                        "assets/images/puri-nilachala-mahaprasad-annadan-seva-1.jpg",
+                        "Sadhus, saints, youth sevaks, and devotees seated in orderly pangat rows inside the decorated ashram courtyard receiving warm sacred Mahaprasad & Annadan Seva in Puri.",
+                        "Nilachala Ashram, Puri Dham",
+                        Arrays.asList("Puri", "Annadan", "Mahaprasad", "Sadhu Seva", "Pangat")),
+                    new ActivityPhoto("photo-puri-9",
+                        "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଥସମାବେଶ ଓ ସାମୂହିକ ପ୍ରସାଦ ସେବନ ପଂକ୍ତି",
+                        "Puri Dham", "puri", "annadan", "Annadan & Prasad Seva", "2026",
+                        "assets/images/puri-nilachala-mahaprasad-annadan-seva-2.jpg",
+                        "Senior saffron-clad saints, Vaishnava devotees, and local youths dining together with reverence on brass thalis in congregational Mahaprasad seva at Puri.",
+                        "Nilachala Ashram, Puri Dham",
+                        Arrays.asList("Puri", "Annadan", "Saints", "Community Seva")),
+                    new ActivityPhoto("photo-puri-10",
+                        "ପବିତ୍ର ମଠ ପ୍ରାଙ୍ଗଣରେ କଦଳୀ ପତ୍ରରେ ସାଧୁସନ୍ଥ ମହାପ୍ରସାଦ ସେବା",
+                        "Puri Dham", "puri", "annadan", "Matha Prasad Seva", "2026",
+                        "assets/images/puri-matha-sadhu-sammelan-prasad-seva.jpg",
+                        "Venerable saints, Vaishnavas, and elders seated upon traditional banana leaves inside an ancient whitewashed Puri Matha courtyard beneath sacred Tulasi and coconut palms.",
+                        "Ancient Matha Courtyard, Puri Dham",
+                        Arrays.asList("Puri", "Matha Seva", "Sadhu Sammelan", "Banana Leaf Prasad")),
+                    new ActivityPhoto("photo-puri-11",
+                        "ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ ୩୪ ଅଙ୍କ ଶିଳାସ୍ତମ୍ଭ ସ୍ଥାପନା ଓ ପବିତ୍ର ପୂଜା ସେବା",
+                        "Puri Dham", "puri", "satsang", "Heritage Plaque & Consecration", "2026",
+                        "assets/images/puri-gajapati-divyasingha-deba-shila-stambha-seva.jpg",
+                        "Parishad State President Sri Sidhartha Sankar Swain and devotees holding an engraved Odia marble plaque (\"ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ • ୩୪ ଅଙ୍କ ଶେଷ ୩୧ ଦିନ • ୦୪.୧୧.୨୬\") alongside a senior sadhu consecrating a stone pedestal in Puri.",
+                        "Heritage Peetha, Puri Dham",
+                        Arrays.asList("Puri", "Gajapati Dibyasingha Deba", "Heritage Plaque", "Consecration")),
+                    new ActivityPhoto("photo-puri-video-6",
+                        "‘ଆର୍ଗସ ନ୍ୟୁଜ’ — ଏଣିକି ପୁରୀରେ ଦୈନିକ ହେବ ନାମ ସଂକୀର୍ତ୍ତନ (ବଡ଼ସନ୍ଥ ମଠ ସାମ୍ବାଦିକ ସମ୍ମିଳନୀ - Live Video)",
+                        "Puri Dham", "puri", "sankirtan", "🎥 Live Broadcast Video (Argus News)", "2026",
+                        "assets/images/puri-argus-news-daily-sankirtan-badasantha-matha-poster.jpg",
+                        "Official Argus News television broadcast (01m 31s) from Badasantha Matha, Puri featuring Matha Mahanta Sri Dibyananda Maharaj and Parishad Working President Sri Sidhartha Sankar Swain announcing daily Harinam Sankirtan across 314 blocks of Odisha.",
+                        "Badasantha Matha, Puri Dham",
+                        Arrays.asList("Puri", "Argus News", "Badasantha Matha", "Live Video", "Daily Sankirtan")),
+                    new ActivityPhoto("photo-puri-video-7",
+                        "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ନଗର ସଂକୀର୍ତ୍ତନ ଓ ପବିତ୍ର ଧ୍ୱଜା ଶୋଭାଯାତ୍ରା (Live Video)",
+                        "Puri Dham", "puri", "sankirtan", "🎥 Live HD Video (Nagar Shobhayatra)", "2026",
+                        "assets/images/puri-sankirtan-nagar-shobhayatra-street-poster.jpg",
+                        "Authentic ground clip showing synchronized rows of kirtan youth artistes in yellow dhotis and red kurtas marching with saffron-red flags and the official Parishad banner.",
+                        "Main Avenue, Puri",
+                        Arrays.asList("Puri", "Nagar Sankirtan", "Shobhayatra", "Live Video", "Youth Mandali")),
+                    new ActivityPhoto("photo-puri-video-8",
+                        "ଶ୍ରୀକ୍ଷେତ୍ର ମହୋଦଧି ଗୋବିନ୍ଦ ଦ୍ୱାଦଶୀ ପବିତ୍ର ସ୍ନାନ ଓ ୧୦୮ କୁମ୍ଭ ପଞ୍ଚାମୃତ ଅର୍ପଣ — OTV (Live Video)",
+                        "Puri Dham", "puri", "satsang", "🎥 Live Broadcast Video (OTV News)", "2026",
+                        "assets/images/puri-mahodadhi-gobinda-dwadashi-panchamruta-snana-otv-poster.jpg",
+                        "Full 04m 28s OdishaTV (OTV) ground broadcast from Puri Mahodadhi Sea Beach on Gobinda Dwadashi featuring Barachhata Matha Mahavir Vigraha, Mahaprabhu Agyanmala, 108 Kumbha Panchamruta procession, senior saints, and State President Sri Sidhartha Sankar Swain.",
+                        "Mahodadhi Sea Beach, Puri Dham",
+                        Arrays.asList("Puri", "OTV News", "Mahodadhi Snana", "Gobinda Dwadashi", "Live Video", "Sadhu Sammelan"))
+                ));
+            }
                         if (photoRepository.findByCityKey("koraput").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
                 photoRepository.saveAll(Arrays.asList(
                     new ActivityPhoto("photo-koraput-video-1", "ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ମହାସମାବେଶ — ବିଧାୟକ ତାରା ପ୍ରସାଦ ବାହିନୀପତି (Live Video)", "Koraput", "koraput",
@@ -394,7 +447,7 @@ public class DataLoader implements CommandLineRunner {
         List<CityChapter> chapters = Arrays.asList(
             // 1. Puri
             new CityChapter("puri", "Puri Dham", "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ • Mula Peetha & Central Headquarters",
-                "Shri Jagannath Seva Samiti & Senior Kirtan Acharyas", "+91 94370 XXXXX", "Mula Peetha", 10,
+                "Shri Jagannath Seva Samiti & Senior Kirtan Acharyas", "+91 94370 XXXXX", "Mula Peetha", 14,
                 Arrays.asList(
                     "Daily Badadanda Harinam Nagar Sankirtan & Prabhat Pheri",
                     "Grand Ratha Yatra & Snana Yatra Seva Shivir along chariot route",
@@ -648,6 +701,55 @@ public class DataLoader implements CommandLineRunner {
                 "Evening devotional gathering (01m 31s) in Puri showcasing thousands of devotees before a grand Sri Rama Vigraha, garlanded mandap pillared hall, elders leading Harinam Sankirtan chants, homa-kunda, deepa, and temple puja rituals.",
                 "Mandap Peetha, Puri Dham",
                 Arrays.asList("Puri", "Sri Rama Darshan", "Mandap Sankirtan", "Live Video", "Sandhya Puja")),
+            new ActivityPhoto("photo-puri-8",
+                "ନୀଳାଚଳ ଆଶ୍ରମରେ ସାଧୁସନ୍ଥ ଓ ଭକ୍ତବୃନ୍ଦଙ୍କ ମହାପ୍ରସାଦ ଅନ୍ନଦାନ ସେବା (ପଂକ୍ତି ଭୋଜନ)",
+                "Puri Dham", "puri", "annadan", "Annadan & Prasad Seva", "2026",
+                "assets/images/puri-nilachala-mahaprasad-annadan-seva-1.jpg",
+                "Sadhus, saints, youth sevaks, and devotees seated in orderly pangat rows inside the decorated ashram courtyard receiving warm sacred Mahaprasad & Annadan Seva in Puri.",
+                "Nilachala Ashram, Puri Dham",
+                Arrays.asList("Puri", "Annadan", "Mahaprasad", "Sadhu Seva", "Pangat")),
+            new ActivityPhoto("photo-puri-9",
+                "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ସନ୍ଥସମାବେଶ ଓ ସାମୂହିକ ପ୍ରସାଦ ସେବନ ପଂକ୍ତି",
+                "Puri Dham", "puri", "annadan", "Annadan & Prasad Seva", "2026",
+                "assets/images/puri-nilachala-mahaprasad-annadan-seva-2.jpg",
+                "Senior saffron-clad saints, Vaishnava devotees, and local youths dining together with reverence on brass thalis in congregational Mahaprasad seva at Puri.",
+                "Nilachala Ashram, Puri Dham",
+                Arrays.asList("Puri", "Annadan", "Saints", "Community Seva")),
+            new ActivityPhoto("photo-puri-10",
+                "ପବିତ୍ର ମଠ ପ୍ରାଙ୍ଗଣରେ କଦଳୀ ପତ୍ରରେ ସାଧୁସନ୍ଥ ମହାପ୍ରସାଦ ସେବା",
+                "Puri Dham", "puri", "annadan", "Matha Prasad Seva", "2026",
+                "assets/images/puri-matha-sadhu-sammelan-prasad-seva.jpg",
+                "Venerable saints, Vaishnavas, and elders seated upon traditional banana leaves inside an ancient whitewashed Puri Matha courtyard beneath sacred Tulasi and coconut palms.",
+                "Ancient Matha Courtyard, Puri Dham",
+                Arrays.asList("Puri", "Matha Seva", "Sadhu Sammelan", "Banana Leaf Prasad")),
+            new ActivityPhoto("photo-puri-11",
+                "ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ ୩୪ ଅଙ୍କ ଶିଳାସ୍ତମ୍ଭ ସ୍ଥାପନା ଓ ପବିତ୍ର ପୂଜା ସେବା",
+                "Puri Dham", "puri", "satsang", "Heritage Plaque & Consecration", "2026",
+                "assets/images/puri-gajapati-divyasingha-deba-shila-stambha-seva.jpg",
+                "Parishad State President Sri Sidhartha Sankar Swain and devotees holding an engraved Odia marble plaque (\"ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ • ୩୪ ଅଙ୍କ ଶେଷ ୩୧ ଦିନ • ୦୪.୧୧.୨୬\") alongside a senior sadhu consecrating a stone pedestal in Puri.",
+                "Heritage Peetha, Puri Dham",
+                Arrays.asList("Puri", "Gajapati Dibyasingha Deba", "Heritage Plaque", "Consecration")),
+            new ActivityPhoto("photo-puri-video-6",
+                "‘ଆର୍ଗସ ନ୍ୟୁଜ’ — ଏଣିକି ପୁରୀରେ ଦୈନିକ ହେବ ନାମ ସଂକୀର୍ତ୍ତନ (ବଡ଼ସନ୍ଥ ମଠ ସାମ୍ବାଦିକ ସମ୍ମିଳନୀ - Live Video)",
+                "Puri Dham", "puri", "sankirtan", "🎥 Live Broadcast Video (Argus News)", "2026",
+                "assets/images/puri-argus-news-daily-sankirtan-badasantha-matha-poster.jpg",
+                "Official Argus News television broadcast (01m 31s) from Badasantha Matha, Puri featuring Matha Mahanta Sri Dibyananda Maharaj and Parishad Working President Sri Sidhartha Sankar Swain announcing daily Harinam Sankirtan across 314 blocks of Odisha.",
+                "Badasantha Matha, Puri Dham",
+                Arrays.asList("Puri", "Argus News", "Badasantha Matha", "Live Video", "Daily Sankirtan")),
+            new ActivityPhoto("photo-puri-video-7",
+                "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ନଗର ସଂକୀର୍ତ୍ତନ ଓ ପବିତ୍ର ଧ୍ୱଜା ଶୋଭାଯାତ୍ରା (Live Video)",
+                "Puri Dham", "puri", "sankirtan", "🎥 Live HD Video (Nagar Shobhayatra)", "2026",
+                "assets/images/puri-sankirtan-nagar-shobhayatra-street-poster.jpg",
+                "Authentic ground clip showing synchronized rows of kirtan youth artistes in yellow dhotis and red kurtas marching with saffron-red flags and the official Parishad banner.",
+                "Main Avenue, Puri",
+                Arrays.asList("Puri", "Nagar Sankirtan", "Shobhayatra", "Live Video", "Youth Mandali")),
+            new ActivityPhoto("photo-puri-video-8",
+                "ଶ୍ରୀକ୍ଷେତ୍ର ମହୋଦଧି ଗୋବିନ୍ଦ ଦ୍ୱାଦଶୀ ପବିତ୍ର ସ୍ନାନ ଓ ୧୦୮ କୁମ୍ଭ ପଞ୍ଚାମୃତ ଅର୍ପଣ — OTV (Live Video)",
+                "Puri Dham", "puri", "satsang", "🎥 Live Broadcast Video (OTV News)", "2026",
+                "assets/images/puri-mahodadhi-gobinda-dwadashi-panchamruta-snana-otv-poster.jpg",
+                "Full 04m 28s OdishaTV (OTV) ground broadcast from Puri Mahodadhi Sea Beach on Gobinda Dwadashi featuring Barachhata Matha Mahavir Vigraha, Mahaprabhu Agyanmala, 108 Kumbha Panchamruta procession, senior saints, and State President Sri Sidhartha Sankar Swain.",
+                "Mahodadhi Sea Beach, Puri Dham",
+                Arrays.asList("Puri", "OTV News", "Mahodadhi Snana", "Gobinda Dwadashi", "Live Video", "Sadhu Sammelan")),
 
             // 2. Malkangiri (Authentic Ground Meeting Photos)
             new ActivityPhoto("photo-malkangiri-1", 
