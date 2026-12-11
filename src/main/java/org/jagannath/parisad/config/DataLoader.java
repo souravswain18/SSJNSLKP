@@ -240,11 +240,11 @@ public class DataLoader implements CommandLineRunner {
                         "State President Sri Sidhartha Sankar Swain along with senior saint and Parishad representative honoring an administrative dignitary with traditional Sambalpuri uttariya in Puri.",
                         "Puri Dham",
                         Arrays.asList("Puri", "Administration", "Official Meeting", "Leadership")),
-                    new ActivityPhoto("photo-puri-7", "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ପାଇଁ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ", "Puri Dham", "puri",
-                        "satsang", "Official Invitation", "2025", "assets/images/puri-dignitary-invitation-uttariya.jpg",
-                        "Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to an honored dignitary for Srikhetra Puri Sankirtan.",
-                        "Puri Dham",
-                        Arrays.asList("Puri", "Invitation", "Sankirtan", "Uttariya")),
+                    new ActivityPhoto("photo-puri-7", "ପୁରୀ ଜିଲ୍ଲାପାଳ ଶ୍ରୀ ଦିବ୍ୟଜ୍ୟୋତି ପରିଡ଼ା, IASଙ୍କୁ ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ", "Puri Dham", "puri",
+                        "satsang", "Official Collector Meet", "2025", "assets/images/puri-dignitary-invitation-uttariya.jpg",
+                        "Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to Puri District Collector & Magistrate Sri Dibyajyoti Parida, IAS for Srikhetra Puri Sankirtan.",
+                        "Collectorate Office, Puri Dham",
+                        Arrays.asList("Puri", "Dibyajyoti Parida", "Collector Puri", "IAS", "Invitation", "Uttariya")),
                     new ActivityPhoto("photo-puri-video-3", "ଶ୍ରୀମନ୍ଦିର ସିଂହଦ୍ୱାର ସମ୍ମୁଖରେ ନାମ ସଂକୀର୍ତ୍ତନ ଶୁଭାରମ୍ଭ — ଭକ୍ତ ସମାବେଶ (Live Video)", "Puri Dham", "puri",
                         "sankirtan", "🎥 Live HD Video (Srimandir Singhadwara)", "2025", "assets/images/puri-srimandir-singhadwara-sankirtan-flag-poster.jpg",
                         "Devotional live footage (01m 26s) right before Sri Jagannath Mandir Singhadwara & Aruna Stambha in Puri: Hundreds of women kirtaniyas and village mandalis led by State President Sri Sidhartha Sankar Swain singing Harinam Sankirtan.",
@@ -257,6 +257,17 @@ public class DataLoader implements CommandLineRunner {
                         Arrays.asList("Puri", "Srimandir", "Banner Launch", "Live Video", "Badadanda"))
                 ));
             }
+            photoRepository.findByCityKey("puri").stream()
+                .filter(p -> "photo-puri-7".equals(p.getPhotoKey()))
+                .findFirst()
+                .ifPresent(p -> {
+                    p.setTitle("ପୁରୀ ଜିଲ୍ଲାପାଳ ଶ୍ରୀ ଦିବ୍ୟଜ୍ୟୋତି ପରିଡ଼ା, IASଙ୍କୁ ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ");
+                    p.setCategoryLabel("Official Collector Meet");
+                    p.setDescription("Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to Puri District Collector & Magistrate Sri Dibyajyoti Parida, IAS for Srikhetra Puri Sankirtan.");
+                    p.setLocation("Collectorate Office, Puri Dham");
+                    p.setTags(Arrays.asList("Puri", "Dibyajyoti Parida", "Collector Puri", "IAS", "Invitation", "Uttariya"));
+                    photoRepository.save(p);
+                });
             if (photoRepository.findByCityKey("puri").stream().noneMatch(p -> "photo-puri-video-5".equals(p.getPhotoKey()))) {
                 photoRepository.save(
                     new ActivityPhoto("photo-puri-video-5",
@@ -615,11 +626,11 @@ public class DataLoader implements CommandLineRunner {
                 "State President Sri Sidhartha Sankar Swain along with senior saint and Parishad representative honoring an administrative dignitary with traditional Sambalpuri uttariya in Puri.",
                 "Puri Dham",
                 Arrays.asList("Puri", "Administration", "Official Meeting", "Leadership")),
-            new ActivityPhoto("photo-puri-7", "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ପାଇଁ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ", "Puri Dham", "puri",
-                "satsang", "Official Invitation", "2025", "assets/images/puri-dignitary-invitation-uttariya.jpg",
-                "Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to an honored dignitary for Srikhetra Puri Sankirtan.",
-                "Puri Dham",
-                Arrays.asList("Puri", "Invitation", "Sankirtan", "Uttariya")),
+            new ActivityPhoto("photo-puri-7", "ପୁରୀ ଜିଲ୍ଲାପାଳ ଶ୍ରୀ ଦିବ୍ୟଜ୍ୟୋତି ପରିଡ଼ା, IASଙ୍କୁ ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ", "Puri Dham", "puri",
+                "satsang", "Official Collector Meet", "2025", "assets/images/puri-dignitary-invitation-uttariya.jpg",
+                "Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to Puri District Collector & Magistrate Sri Dibyajyoti Parida, IAS for Srikhetra Puri Sankirtan.",
+                "Collectorate Office, Puri Dham",
+                Arrays.asList("Puri", "Dibyajyoti Parida", "Collector Puri", "IAS", "Invitation", "Uttariya")),
             new ActivityPhoto("photo-puri-video-3", "ଶ୍ରୀମନ୍ଦିର ସିଂହଦ୍ୱାର ସମ୍ମୁଖରେ ନାମ ସଂକୀର୍ତ୍ତନ ଶୁଭାରମ୍ଭ — ଭକ୍ତ ସମାବେଶ (Live Video)", "Puri Dham", "puri",
                 "sankirtan", "🎥 Live HD Video (Srimandir Singhadwara)", "2025", "assets/images/puri-srimandir-singhadwara-sankirtan-flag-poster.jpg",
                 "Devotional live footage (01m 26s) right before Sri Jagannath Mandir Singhadwara & Aruna Stambha in Puri: Hundreds of women kirtaniyas and village mandalis led by State President Sri Sidhartha Sankar Swain singing Harinam Sankirtan.",

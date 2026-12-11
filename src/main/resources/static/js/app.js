@@ -122,10 +122,10 @@ let cityChaptersData = [
       },
       {
         id: 'puri-photo-10',
-        title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ପାଇଁ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ',
-        subTitle: 'Presenting Official Srikhetra Sankirtan Invitation & Sacred Uttariya',
+        title: 'ପୁରୀ ଜିଲ୍ଲାପାଳ ଶ୍ରୀ ଦିବ୍ୟଜ୍ୟୋତି ପରିଡ଼ା, IASଙ୍କୁ ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ',
+        subTitle: 'Presenting Official Srikhetra Sankirtan Invitation & Sacred Uttariya to Puri Collector Sri Dibyajyoti Parida, IAS',
         src: 'assets/images/puri-dignitary-invitation-uttariya.jpg',
-        desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to an honored dignitary for Srikhetra Puri Harinam Sankirtan programmes.',
+        desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to Puri District Collector & Magistrate Sri Dibyajyoti Parida, IAS for Srikhetra Puri Harinam Sankirtan programmes.',
         year: '2025'
       }
     ],
@@ -1181,16 +1181,16 @@ let activitiesData = [
   },
   {
     id: 'photo-puri-7',
-    title: 'ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ପାଇଁ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ',
+    title: 'ପୁରୀ ଜିଲ୍ଲାପାଳ ଶ୍ରୀ ଦିବ୍ୟଜ୍ୟୋତି ପରିଡ଼ା, IASଙ୍କୁ ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ ମହାସଂକୀର୍ତ୍ତନ ନିମନ୍ତ୍ରଣ ପତ୍ର ଓ ଉତ୍ତରୀୟ ଅର୍ପଣ',
     city: 'Puri Dham',
     cityKey: 'puri',
     category: 'satsang',
-    categoryLabel: 'Official Invitation',
+    categoryLabel: 'Official Collector Meet',
     year: '2025',
     imageSrc: 'assets/images/puri-dignitary-invitation-uttariya.jpg',
-    desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to an honored dignitary for Srikhetra Puri Sankirtan.',
-    location: 'Puri Dham',
-    tags: ['Puri', 'Invitation', 'Sankirtan', 'Uttariya']
+    desc: 'Parishad State President Sri Sidhartha Sankar Swain, senior saint, and organizers presenting an official Odia invitation letter and traditional uttariya to Puri District Collector & Magistrate Sri Dibyajyoti Parida, IAS for Srikhetra Puri Sankirtan.',
+    location: 'Collectorate Office, Puri Dham',
+    tags: ['Puri', 'Dibyajyoti Parida', 'Collector Puri', 'IAS', 'Invitation', 'Uttariya']
   },
   {
     id: 'photo-puri-video-3',
