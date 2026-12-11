@@ -52,8 +52,8 @@ public class DataLoader implements CommandLineRunner {
             }
         });
         chapterRepository.findByCityKey("puri").ifPresent(ch -> {
-            if (ch.getPhotoCount() != 14) {
-                ch.setPhotoCount(14);
+            if (ch.getPhotoCount() != 15) {
+                ch.setPhotoCount(15);
                 chapterRepository.save(ch);
             }
         });
@@ -332,6 +332,17 @@ public class DataLoader implements CommandLineRunner {
                         Arrays.asList("Puri", "OTV News", "Mahodadhi Snana", "Gobinda Dwadashi", "Live Video", "Sadhu Sammelan"))
                 ));
             }
+            if (photoRepository.findByCityKey("puri").stream().noneMatch(p -> "photo-puri-12".equals(p.getPhotoKey()))) {
+                photoRepository.save(
+                    new ActivityPhoto("photo-puri-12",
+                        "ପୁରୀ ଆରକ୍ଷୀ ଅଧୀକ୍ଷକ (SP) ଓ ଓଡ଼ିଶା ପୋଲିସ୍‌ ଅଧିକାରୀଙ୍କ ସହ ସୌଜନ୍ୟମୂଳକ ସାକ୍ଷାତ",
+                        "Puri Dham", "puri", "satsang", "Official Police Meet", "2026",
+                        "assets/images/puri-sp-office-police-superintendent-meeting.jpg",
+                        "Parishad State President Sri Sidhartha Sankar Swain and senior Vaishnava saint presenting ceremonial Sambalpuri uttariya and Parishad literature to the senior Odisha Police IPS Officer at the Superintendent of Police Office in Puri for peaceful Sankirtan procession coordination.",
+                        "Superintendent of Police (SP) Office, Puri",
+                        Arrays.asList("Puri", "Odisha Police", "SP Office", "IPS", "Official Meeting", "Uttariya"))
+                );
+            }
                         if (photoRepository.findByCityKey("koraput").stream().noneMatch(p -> p.getPhotoKey() != null && p.getPhotoKey().contains("video"))) {
                 photoRepository.saveAll(Arrays.asList(
                     new ActivityPhoto("photo-koraput-video-1", "ଜୟପୁର ଦଶହରା ପଡ଼ିଆ ଜିଲ୍ଲା ସ୍ତରୀୟ ସଂକୀର୍ତ୍ତନ ମହାସମାବେଶ — ବିଧାୟକ ତାରା ପ୍ରସାଦ ବାହିନୀପତି (Live Video)", "Koraput", "koraput",
@@ -447,7 +458,7 @@ public class DataLoader implements CommandLineRunner {
         List<CityChapter> chapters = Arrays.asList(
             // 1. Puri
             new CityChapter("puri", "Puri Dham", "ଶ୍ରୀକ୍ଷେତ୍ର ପୁରୀ • Mula Peetha & Central Headquarters",
-                "Shri Jagannath Seva Samiti & Senior Kirtan Acharyas", "+91 94370 XXXXX", "Mula Peetha", 14,
+                "Shri Jagannath Seva Samiti & Senior Kirtan Acharyas", "+91 94370 XXXXX", "Mula Peetha", 15,
                 Arrays.asList(
                     "Daily Badadanda Harinam Nagar Sankirtan & Prabhat Pheri",
                     "Grand Ratha Yatra & Snana Yatra Seva Shivir along chariot route",
@@ -750,6 +761,13 @@ public class DataLoader implements CommandLineRunner {
                 "Full 04m 28s OdishaTV (OTV) ground broadcast from Puri Mahodadhi Sea Beach on Gobinda Dwadashi featuring Barachhata Matha Mahavir Vigraha, Mahaprabhu Agyanmala, 108 Kumbha Panchamruta procession, senior saints, and State President Sri Sidhartha Sankar Swain.",
                 "Mahodadhi Sea Beach, Puri Dham",
                 Arrays.asList("Puri", "OTV News", "Mahodadhi Snana", "Gobinda Dwadashi", "Live Video", "Sadhu Sammelan")),
+            new ActivityPhoto("photo-puri-12",
+                "ପୁରୀ ଆରକ୍ଷୀ ଅଧୀକ୍ଷକ (SP) ଓ ଓଡ଼ିଶା ପୋଲିସ୍‌ ଅଧିକାରୀଙ୍କ ସହ ସୌଜନ୍ୟମୂଳକ ସାକ୍ଷାତ",
+                "Puri Dham", "puri", "satsang", "Official Police Meet", "2026",
+                "assets/images/puri-sp-office-police-superintendent-meeting.jpg",
+                "Parishad State President Sri Sidhartha Sankar Swain and senior Vaishnava saint presenting ceremonial Sambalpuri uttariya and Parishad literature to the senior Odisha Police IPS Officer at the Superintendent of Police Office in Puri for peaceful Sankirtan procession coordination.",
+                "Superintendent of Police (SP) Office, Puri",
+                Arrays.asList("Puri", "Odisha Police", "SP Office", "IPS", "Official Meeting", "Uttariya")),
 
             // 2. Malkangiri (Authentic Ground Meeting Photos)
             new ActivityPhoto("photo-malkangiri-1", 

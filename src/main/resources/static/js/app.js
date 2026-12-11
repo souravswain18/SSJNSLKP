@@ -46,7 +46,7 @@ let cityChaptersData = [
       'Continuous Ananda Bazar Mahaprasad distribution to sadhus & pilgrims',
       'Kartik Niyam Seva Akhanda Kirtan & Traditional Bhajan Samaroh'
     ],
-    photoCount: 14,
+    photoCount: 15,
     photos: [
       {
         id: 'puri-photo-1',
@@ -158,6 +158,14 @@ let cityChaptersData = [
         subTitle: 'Historic Plaque Dedication ("Gajapati Dibyasingha Deba 34 Anka") & Shrine Pedestal Consecration',
         src: 'assets/images/puri-gajapati-divyasingha-deba-shila-stambha-seva.jpg',
         desc: 'Parishad State President Sri Sidhartha Sankar Swain and devotees holding an engraved Odia marble plaque ("ଗଜପତି ଦିବ୍ୟସିଂହ ଦେବ • ୩୪ ଅଙ୍କ ଶେଷ ୩୧ ଦିନ • ୦୪.୧୧.୨୬") alongside a senior sadhu consecrating a stone pedestal in Puri.',
+        year: '2026'
+      },
+      {
+        id: 'puri-photo-15',
+        title: 'ପୁରୀ ଆରକ୍ଷୀ ଅଧୀକ୍ଷକ (SP) ଓ ଓଡ଼ିଶା ପୋଲିସ୍‌ ଅଧିକାରୀଙ୍କ ସହ ସୌଜନ୍ୟମୂଳକ ସାକ୍ଷାତ',
+        subTitle: 'Courtesy Meet & Sacred Uttariya Felicitation at SP Office, Puri (Odisha Police)',
+        src: 'assets/images/puri-sp-office-police-superintendent-meeting.jpg',
+        desc: 'Parishad State President Sri Sidhartha Sankar Swain and senior Vaishnava saint presenting ceremonial Sambalpuri uttariya and Parishad literature to the senior Odisha Police IPS Officer at the Superintendent of Police Office in Puri for peaceful Sankirtan procession coordination.',
         year: '2026'
       }
     ],
@@ -1398,6 +1406,19 @@ let activitiesData = [
     desc: 'Full 04m 28s OdishaTV (OTV) ground broadcast from Puri Mahodadhi Sea Beach on Gobinda Dwadashi featuring Barachhata Matha Mahavir Vigraha, Mahaprabhu Agyanmala, 108 Kumbha Panchamruta procession, senior saints, and State President Sri Sidhartha Sankar Swain.',
     location: 'Mahodadhi Sea Beach, Puri Dham',
     tags: ['Puri', 'OTV News', 'Mahodadhi Snana', 'Gobinda Dwadashi', 'Live Video', 'Sadhu Sammelan']
+  },
+  {
+    id: 'photo-puri-12',
+    title: 'ପୁରୀ ଆରକ୍ଷୀ ଅଧୀକ୍ଷକ (SP) ଓ ଓଡ଼ିଶା ପୋଲିସ୍‌ ଅଧିକାରୀଙ୍କ ସହ ସୌଜନ୍ୟମୂଳକ ସାକ୍ଷାତ',
+    city: 'Puri Dham',
+    cityKey: 'puri',
+    category: 'satsang',
+    categoryLabel: 'Official Police Meet',
+    year: '2026',
+    imageSrc: 'assets/images/puri-sp-office-police-superintendent-meeting.jpg',
+    desc: 'Parishad State President Sri Sidhartha Sankar Swain and senior Vaishnava saint presenting ceremonial Sambalpuri uttariya and Parishad literature to the senior Odisha Police IPS Officer at the Superintendent of Police Office in Puri for peaceful Sankirtan procession coordination.',
+    location: 'Superintendent of Police (SP) Office, Puri',
+    tags: ['Puri', 'Odisha Police', 'SP Office', 'IPS', 'Official Meeting', 'Uttariya']
   },
   // 2. Malkangiri (Authentic Ground Meeting Photos)
   {
